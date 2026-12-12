@@ -1,0 +1,32 @@
+name: Build Windows installer
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-2022
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
+        with:
+          persist-credentials: false
+      - name: Compile the Windows executables and MSI
+        shell: pwsh
+        run: ./Build-Installer.ps1
+      - name: Upload the unsigned build
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: service-desk-windows-unsigned
+          path: |
+            artifacts/Service-Desk-Setup-*-unsigned.msi
+            work/InfoAzi-Cleaner-*.exe
+            work/InfoAzi-Backup-Worker.exe
+            work/InfoAzi-Maintenance-Service.exe
+          if-no-files-found: error
