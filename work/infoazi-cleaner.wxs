@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?ifndef PayloadDirectory ?>
+  <?define PayloadDirectory = work ?>
+<?endif ?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+  <Product Id="*" Name="Service Desk" Language="1040" Version="1.0.61" Manufacturer="InfoAzi"
+           UpgradeCode="{1EB5F195-9359-406C-B0EB-9AE6602BD08B}" Codepage="1252">
+    <Package InstallerVersion="500" Compressed="yes" InstallScope="perMachine" Platform="x86" />
+    <MajorUpgrade DowngradeErrorMessage="È già installata una versione più recente della suite InfoAzi." />
+    <MediaTemplate EmbedCab="yes" />
+    <Icon Id="InfoAziCleanerDesktop.ico" SourceFile="outputs\Service-Desk.ico" />
+    <Property Id="ARPPRODUCTICON" Value="InfoAziCleanerDesktop.ico" />
+    <Property Id="ARPURLINFOABOUT" Value="https://www.infoazi.net/ottimizzazioni-windows.html" />
+    <Property Id="DISABLEADVTSHORTCUTS" Value="1" />
+    <Property Id="ACCEPTLICENSE" Secure="yes" />
+    <Property Id="INFOAZIBACKGROUNDUPDATE" Secure="yes" />
+    <CustomAction Id="RequireInfoAziLicense" Error="Per installare la suite InfoAzi, leggi e accetta le condizioni d’uso." />
+    <InstallExecuteSequence>
+      <Custom Action="RequireInfoAziLicense" Before="InstallValidate">NOT Installed AND ACCEPTLICENSE &lt;&gt; "1"</Custom>
+    </InstallExecuteSequence>
+
+    <Directory Id="TARGETDIR" Name="SourceDir">
+      <Directory Id="ProgramFilesFolder">
+        <Directory Id="InfoAziFolder" Name="InfoAzi">
+          <Directory Id="INSTALLFOLDER" Name="Cleaner">
+            <Component Id="CleanerProgram" Guid="*">
+              <File Id="CleanerExe" Name="InfoAzi Cleaner.exe" KeyPath="yes"
+                    Source="$(var.PayloadDirectory)\InfoAzi-Cleaner-1.0.61.exe">
+                <Shortcut Id="CleanerDesktop" Directory="DesktopFolder" Name="Service Desk"
+                          Description="Apri gli strumenti gratuiti di InfoAzi per Windows"
+                          WorkingDirectory="INSTALLFOLDER" Advertise="yes">
+                  <ShortcutProperty Key="System.AppUserModel.ID" Value="InfoAzi.Cleaner" />
+                </Shortcut>
+                <Shortcut Id="CleanerStartMenu" Directory="ProgramMenuFolder" Name="Service Desk"
+                          Description="Apri gli strumenti gratuiti di InfoAzi per Windows"
+                          WorkingDirectory="INSTALLFOLDER" Advertise="yes">
+                  <ShortcutProperty Key="System.AppUserModel.ID" Value="InfoAzi.Cleaner" />
+                </Shortcut>
+              </File>
+            </Component>
+            <Component Id="BackupWorkerProgram" Guid="*">
+              <File Id="BackupWorkerExe" Name="InfoAzi Backup Worker.exe" KeyPath="yes"
+                    Source="$(var.PayloadDirectory)\InfoAzi-Backup-Worker.exe">
+                <Shortcut Id="ServiceDeskSignIn" Directory="StartupFolder" Name="InfoAzi Service Desk"
+                          Description="Avvia l’icona di Service Desk in background" WorkingDirectory="INSTALLFOLDER"
+                          Arguments="--startup-tray" Advertise="yes" Icon="InfoAziCleanerDesktop.ico" />
+              </File>
+            </Component>
+            <Component Id="MaintenanceServiceProgram" Guid="*">
+              <File Id="MaintenanceServiceExe" Name="InfoAzi Maintenance Service.exe" KeyPath="yes"
+                    Source="$(var.PayloadDirectory)\InfoAzi-Maintenance-Service.exe" />
+              <ServiceInstall Id="InstallMaintenanceService" Name="InfoAziPCSprint"
+                              DisplayName="Service Desk Maintenance"
+                              Description="Manutenzione periodica di sistema in background."
+                              Type="ownProcess" Start="auto" ErrorControl="normal" Vital="yes" />
+              <ServiceControl Id="ControlMaintenanceService" Name="InfoAziPCSprint"
+                              Start="install" Stop="both" Remove="uninstall" Wait="yes" />
+            </Component>
+          </Directory>
+        </Directory>
+      </Directory>
+      <Directory Id="DesktopFolder" Name="Desktop" />
+      <Directory Id="ProgramMenuFolder" />
+      <Directory Id="StartupFolder" />
+    </Directory>
+    <Feature Id="Cleaner" Title="Service Desk" Level="1">
+      <ComponentRef Id="CleanerProgram" />
+      <ComponentRef Id="BackupWorkerProgram" />
+      <ComponentRef Id="MaintenanceServiceProgram" />
+    </Feature>
+
+    <UIRef Id="WixUI_Common" />
+    <UI>
+      <TextStyle Id="WixUI_Font_Normal" FaceName="Tahoma" Size="8" />
+      <TextStyle Id="WixUI_Font_Bigger" FaceName="Tahoma" Size="12" />
+      <TextStyle Id="WixUI_Font_Title" FaceName="Tahoma" Size="9" Bold="yes" />
+      <Property Id="DefaultUIFont" Value="WixUI_Font_Normal" />
+      <Property Id="WixUI_Mode" Value="Minimal" />
+      <Property Id="ARPNOMODIFY" Value="1" />
+      <DialogRef Id="ErrorDlg" />
+      <DialogRef Id="FatalError" />
+      <DialogRef Id="FilesInUse" />
+      <DialogRef Id="MsiRMFilesInUse" />
+      <DialogRef Id="PrepareDlg" />
+      <DialogRef Id="ProgressDlg" />
+      <DialogRef Id="ResumeDlg" />
+      <DialogRef Id="UserExit" />
+
+      <Publish Dialog="WelcomeDlg" Control="Next" Event="NewDialog" Value="LicenseAgreementDlg">NOT Installed</Publish>
+      <Publish Dialog="WelcomeDlg" Control="Next" Event="NewDialog" Value="VerifyReadyDlg">Installed AND PATCH</Publish>
+      <Publish Dialog="LicenseAgreementDlg" Control="Back" Event="NewDialog" Value="WelcomeDlg">1</Publish>
+      <Publish Dialog="LicenseAgreementDlg" Control="Next" Property="ACCEPTLICENSE" Value="1" Order="1">LicenseAccepted = "1"</Publish>
+      <Publish Dialog="LicenseAgreementDlg" Control="Next" Event="NewDialog" Value="VerifyReadyDlg" Order="2">LicenseAccepted = "1"</Publish>
+      <Publish Dialog="VerifyReadyDlg" Control="Back" Event="NewDialog" Value="LicenseAgreementDlg" Order="1">NOT Installed</Publish>
+      <Publish Dialog="VerifyReadyDlg" Control="Back" Event="NewDialog" Value="MaintenanceTypeDlg" Order="2">Installed AND NOT PATCH</Publish>
+      <Publish Dialog="VerifyReadyDlg" Control="Back" Event="NewDialog" Value="WelcomeDlg" Order="3">Installed AND PATCH</Publish>
+      <Publish Dialog="MaintenanceWelcomeDlg" Control="Next" Event="NewDialog" Value="MaintenanceTypeDlg">1</Publish>
+      <Publish Dialog="MaintenanceTypeDlg" Control="Back" Event="NewDialog" Value="MaintenanceWelcomeDlg">1</Publish>
+      <Publish Dialog="MaintenanceTypeDlg" Control="RepairButton" Event="NewDialog" Value="VerifyReadyDlg">1</Publish>
+      <Publish Dialog="MaintenanceTypeDlg" Control="RemoveButton" Event="NewDialog" Value="VerifyReadyDlg">1</Publish>
+      <Publish Dialog="ExitDialog" Control="Finish" Event="EndDialog" Value="Return" Order="999">1</Publish>
+    </UI>
+    <WixVariable Id="WixUILicenseRtf" Value="work\service-desk-setup-info.rtf" />
+    <WixVariable Id="WixUIBannerBmp" Value="work\service-desk-banner.bmp" />
+    <WixVariable Id="WixUIDialogBmp" Value="work\service-desk-dialog.bmp" />
+  </Product>
+</Wix>

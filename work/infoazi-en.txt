@@ -1,0 +1,1162 @@
+Pulisce temporanei, cache e residui Windows. Per Download scegli tu.|Clears temporary files, caches and Windows leftovers. You choose what happens to Downloads.
+Risparmio energetico|Power and battery
+Profili per autonomia e prestazioni.|Power plans for battery life and performance.
+Pulizia temporanei|Temporary file cleanup
+Ripulisci residui, cache DirectX e %TEMP%.|Clear leftovers, the DirectX cache and %TEMP%.
+Cache browser e disco|Browser caches and storage
+Pulisci la cache dei browser chiusi.|Clear caches for closed browsers.
+RAM, disco e avvio|Memory, storage and startup
+Controlla le app e l’uso delle risorse.|Review apps and resource usage.
+Manutenzione Windows e driver|Windows maintenance and drivers
+Ripara Windows, ottimizza la rete e aggiorna i driver.|Repair Windows, optimize the network and update drivers.
+Aggiorna le app compatibili.|Update supported apps.
+File e cartelle|Files and folders
+Spazio, duplicati e cartelle vuote.|Disk usage, duplicates and empty folders.
+Backup incrementale su disco o in rete.|Incremental backup to a drive or network share.
+Residui, DirectX e %TEMP%.|Leftovers, DirectX and %TEMP%.
+Backup su disco o in rete.|Backup to a drive or network.
+Naviga nell’elenco o digita il percorso di un disco o di una cartella SMB.|Browse the list or enter the path to a drive or SMB folder.
+Scegli file o cartelle locali o di rete. Usa Ctrl o Maiusc per selezionare più elementi.|Choose local or network files and folders. Use Ctrl or Shift to select multiple items.
+La pulizia automatica delle cache è disattivata.|Automatic cache cleanup is disabled.
+La pulizia delle cache è già in corso.|Cache cleanup is already running.
+Ricerca dei profili dei browser…|Finding browser profiles…
+ è aperto, anche in background. Cache saltata.| is still running. Its cache was skipped.
+Analisi delle cache di |Scanning caches for 
+{0} · pulizia {1} · {2} file già rimossi|{0} · Clearing {1} · {2} files removed so far
+{0} · {1} file rimossi · {2} liberati|{0} · {1} files removed · {2} freed
+Nessun file di cache rimovibile trovato.|No removable cache files found.
+Nessun file di cache datato trovato.|No old cache files found.
+{0} file {1}, {2}.|{0} files {1}, {2}.
+rimossi|removed
+disponibili|available
+ File in uso, protetti o cambiati: {0}.| Files in use, protected or changed: {0}.
+ Cartelle cache non accessibili: {0}.| Inaccessible cache folders: {0}.
+ Il browser si è aperto durante il controllo. Operazione su questa cache interrotta.| The browser started during the scan. Work on this cache stopped.
+Nessuna cache selezionata disponibile.|No selected caches are available.
+Cache grafica|Graphics cache
+Cache script|Script cache
+Cache di avvio|Startup cache
+Cache dei siti|Website cache
+Cache browser e spazio su disco|Browser caches and disk space
+Scegli i browser e le cache da pulire. La selezione consigliata comprende la cache dei siti. |Choose which browsers and caches to clean. The recommended selection includes website caches. 
+Cronologia, password, cookie e preferiti vengono conservati.|History, passwords, cookies and bookmarks are kept.
+Selezione consigliata|Recommended selection
+Seleziona tutte le cache|Select all caches
+Analizza cache|Scan caches
+Pulisci selezionate|Clean selected caches
+Pulisci i dati selezionati|Clean selected data
+Analizza i dati selezionati|Analyze selected data
+Pulizia dei dati|Data cleanup
+Analisi dei dati|Data analysis
+Dati dei browser non disponibili. |Browser data is unavailable. 
+Scegli cache, cookie e cronologia per i browser compatibili.|Choose caches, cookies and history for supported browsers.
+Dati da pulire|Data to clean
+Dati da controllare|Data to review
+Browser e tipi di dati selezionabili|Browsers and selectable data types
+Resoconto della pulizia dei browser|Browser cleanup report
+Scegli il browser e i dati da rimuovere. La selezione consigliata include solo la cache dei siti. I preferiti, le password salvate e i file scaricati restano al loro posto.|Choose the browser and the data to remove. The recommended selection includes website caches only. Bookmarks, saved passwords and downloaded files are kept.
+Cookie e accessi ai siti|Cookies and website sign-ins
+Cronologia di navigazione e dei download|Browsing and download history
+Cronologia di Firefox|Firefox history
+In Firefox premi Ctrl+Maiusc+Canc. Scegli l’intervallo e seleziona la cronologia da cancellare. I segnalibri restano disponibili.|In Firefox press Ctrl+Shift+Delete. Choose a time range and select the history you want to clear. Bookmarks are kept.
+Confermi la rimozione dei dati selezionati da tutti i profili dei browser indicati? Eliminare i cookie può scollegarti dai siti. La cronologia dei download viene rimossa insieme alla cronologia di navigazione.|Remove the selected data from all profiles of the listed browsers? Deleting cookies may sign you out of websites. Download history is removed with browsing history.
+ è aperto, anche in background. Dati selezionati saltati.| is still running. Its selected data was skipped.
+{0} · {1}: {2} file {3}, {4}. Elementi in uso o saltati: {5}.|{0} · {1}: {2} files {3}, {4}. Items in use or skipped: {5}.
+Se prosegui, la pulizia salta i dati dei browser ancora aperti.|If you continue, data from browsers that are still open is skipped.
+Pulisci i browser chiusi|Clean closed browsers
+Aggiorna automaticamente i driver quando il PC è inattivo|Update drivers automatically while the PC is idle
+Driver automatici attivi. Il controllo parte con il PC inattivo, collegato alla corrente e alla rete.|Automatic driver updates are on. Checks run while the PC is idle, on external power and connected to the network.
+Driver automatici disattivati.|Automatic driver updates are off.
+Ultimo controllo automatico dei driver|Last automatic driver check
+Nessun controllo automatico dei driver completato.|No automatic driver check has completed.
+HP: download di HP Image Assistant dal sito ufficiale|HP: downloading HP Image Assistant from the official website
+HP: preparazione di HP Image Assistant|HP: preparing HP Image Assistant
+Svuota Cestino|Empty Recycle Bin
+Vuoi eliminare definitivamente i file che hai spostato nel Cestino?|Permanently delete all files in the Recycle Bin?
+Cestino svuotato.|Recycle Bin emptied.
+Windows ha segnalato un problema o il Cestino è già vuoto.|Windows reported a problem, or the Recycle Bin is already empty.
+Archiviazione Windows|Windows storage settings
+All’apertura pulisci le cache datate dei browser chiusi|Clear older caches for closed browsers at launch
+Browser e tipi di cache selezionabili|Selectable browsers and cache types
+Tipo di cache|Cache type
+Resoconto della pulizia cache|Cache cleanup report
+Cache da controllare|Caches to scan
+Resoconto|Report
+Pulizia automatica all’apertura|Automatic cleanup at launch
+Pulizia cache|Cache cleanup
+Analisi cache|Cache scan
+ in corso.| in progress.
+Cache non disponibili. |Caches unavailable. 
+ completata.| complete.
+Chiudi i browser prima della pulizia|Close your browsers before cleaning
+Salva il lavoro nei browser elencati e chiudili, anche in background. Poi premi Ricontrolla. |Save your work and close the listed browsers, including those running in the background. Then select Check again. 
+Se prosegui, la pulizia salta le cache dei browser ancora aperti.|If you continue, cleanup skips the caches of any browsers still running.
+Browser aperti|Running browsers
+Ricontrolla|Check again
+Alcuni browser sono ancora in esecuzione.|Some browsers are still running.
+Continua la pulizia|Continue cleaning
+Pulisci il PC|Clean this PC
+Sistema e aggiorna il PC|Maintain and update this PC
+Cosa vuoi fare?|Choose an action
+Libera spazio eliminando i file temporanei.|Free up space by removing temporary files.
+Pulisce subito. Aggiorna mentre il PC è inattivo.|Cleans now. Updates while the PC is idle.
+Pulisce subito. Quando il PC è inattivo, aggiorna app e driver, verifica Windows e ottimizza la rete.|Cleans now. While the PC is idle, it updates apps and drivers, checks Windows and optimizes the network.
+Stato aggiornamenti|Update status
+Qui trovi le fasi e gli esiti degli aggiornamenti avviati da Sistema e aggiorna il PC.|Follow the steps and results of updates from Maintain and update this PC.
+Nessuna operazione di aggiornamento pianificata.|No updates have been scheduled.
+Aggiornamenti in coda. Partiranno dopo almeno 5 minuti di inattività, con corrente e rete disponibili.|Updates are queued. They start after at least 5 idle minutes, with power and network available.
+Aggiornamenti già in coda o in corso.|Updates are already queued or running.
+Installa Service Desk per pianificare gli aggiornamenti.|Install Service Desk to schedule updates.
+Completa gli aggiornamenti richiesti da Service Desk quando il PC è inattivo.|Completes the updates requested in Service Desk while the PC is idle.
+Aggiornamenti terminati. Consulta il resoconto per gli esiti.|Updates finished. Read the report for the results.
+Aggiornamenti interrotti. Consulta il resoconto per i dettagli.|Updates were interrupted. Read the report for details.
+Aggiorna app con WinGet|Update apps with WinGet
+Preparazione della pulizia…|Preparing cleanup…
+Segui ricerca, download e installazione delle app. WinGet può richiedere diversi minuti.|Follow the search, downloads and installation. WinGet can take several minutes.
+Resoconto delle operazioni|Activity report
+Chiudi|Close
+Chiusura delle app selezionate|Closing selected apps
+Operazione terminata. Consulta il resoconto per gli esiti.|Finished. See the report for results.
+File temporanei|Temporary files
+Attesa della pulizia automatica dei temporanei…|Waiting for automatic temporary file cleanup…
+Cache dei browser|Browser caches
+Attesa della pulizia automatica delle cache…|Waiting for automatic cache cleanup…
+File temporanei e cache dei browser|Temporary files and browser caches
+Aggiornamenti app con WinGet|App updates with WinGet
+WinGet in corso · |WinGet running · 
+ · Attendi qualche minuto per il controllo e l’installazione delle app.| · Allow a few minutes to check for and install app updates.
+Continua in background|Continue in the background
+Protezione sistema, manutenzione e driver|System Protection, maintenance and drivers
+Pulizia in corso…|Cleanup in progress…
+Pulisci cartella %TEMP%|Empty %TEMP%
+Pulizia completa svuota %TEMP%, ripulisce la cache DirectX e rimuove i residui Windows idonei. |Full Cleanup empties %TEMP%, clears the DirectX cache and removes eligible Windows leftovers. 
+Per Download scegli tu. Analizza mostra i file di %TEMP% datati di almeno 7 giorni.|You choose what happens to Downloads. Scan lists files in %TEMP% that are at least seven days old.
+Pulizia completa|Full Cleanup
+&Analizza|&Scan
+Seleziona &tutti|Select &all
+&Elimina selezionati|&Delete selected files
+&Archiviazione Windows|Windows &storage settings
+Pulisci %TEMP% automaticamente all’apertura|Clean %TEMP% automatically at launch
+File temporanei selezionabili|Selectable temporary files
+Dimensione|Size
+Ultima modifica|Modified
+Resoconto della pulizia completa|Full cleanup report
+Pulizia completa di %TEMP% in corso…|Clearing %TEMP%…
+Preparazione della pulizia completa…|Preparing full cleanup…
+Pulizia terminata. Consulta il risultato per ogni cartella.|Cleanup finished. See the result for each folder.
+Pulizia interrotta. |Cleanup stopped. 
+Analisi dei file temporanei…|Scanning temporary files…
+{0} file trovati · {1} totali|{0} files found · {1} total
+Eliminare definitivamente {0} file temporanei selezionati?|Permanently delete the {0} selected temporary files?
+Verifica ed eliminazione di {0} file selezionati…|Checking and removing {0} selected files…
+{0} eliminati · {1} rimossi · {2} saltati o cambiati|{0} deleted · {1} freed · {2} skipped or changed
+Vuoi svuotare la cartella Download?\n\n|Empty your Downloads folder?\n\n
+Sì elimina definitivamente i file rimovibili, anche quelli personali. No mantiene tutto il contenuto e prosegue con la pulizia.|Yes permanently removes eligible files, including personal files. No keeps the folder contents and continues cleanup.
+Svuotare Download?|Empty Downloads?
+%TEMP% · verifica della cartella dell’utente…|%TEMP% · Checking the user’s temporary folder…
+Cartella saltata perché coincide con Download o ne contiene il percorso.|Skipped because this folder overlaps with Downloads.
+Cache grafica DirectX|DirectX graphics cache
+Dump di arresto delle app (oltre 7 giorni)|App crash dumps (over 7 days old)
+Rapporti errori archiviati (oltre 7 giorni)|Archived error reports (over 7 days old)
+Temporanei di Windows (oltre 7 giorni)|Windows temporary files (over 7 days old)
+Download — contenuto conservato.|Downloads — contents kept.
+Download — percorso cambiato. Contenuto conservato.|Downloads — location changed. Contents kept.
+Cartella saltata perché il percorso si sovrappone a Download.|Skipped because this folder overlaps with Downloads.
+Cartella assente o non accessibile.|Folder missing or inaccessible.
+ · scansione…| · Scanning…
+Nessun elemento rimovibile trovato.|No removable items found.
+{0} file e {1} sottocartelle rimossi · {2} liberati.\r\n|{0} files and {1} subfolders removed · {2} freed.\r\n
+File in uso, protetti o cambiati: {0}.\r\n|Files in use, protected or changed: {0}.\r\n
+Alcuni elementi sono ancora presenti nella cartella.|Some items remain in the folder.
+Cartella saltata. |Folder skipped. 
+La cartella temporanea locale non è disponibile.|The local temporary folder is unavailable.
+La pulizia automatica dei file temporanei è disattivata.|Automatic temporary file cleanup is disabled.
+La pulizia dei file temporanei è già in corso.|Temporary file cleanup is already running.
+{0} file e {1} sottocartelle rimossi · {2} liberati. {3}|{0} files and {1} subfolders removed · {2} freed. {3}
+%TEMP% è vuota.|%TEMP% is empty.
+Restano elementi in uso, protetti o appena creati.|Items in use, protected items or newly created items remain.
+{0} file rimossi. Spazio liberato {1}.|{0} files removed. {1} freed.
+Scansione della cartella…|Scanning the folder…
+{0} file da verificare|{0} files to check
+{0}/{1} file verificati · {2} rimossi|{0}/{1} files checked · {2} removed
+Rimozione delle sottocartelle vuote…|Removing empty subfolders…
+Windows non indica una cartella %TEMP% per questo account.|Windows did not provide a %TEMP% folder for this account.
+La pulizia richiede una cartella Temp o Tmp all’interno del profilo Windows.|Cleanup requires a Temp or Tmp folder inside the Windows user profile.
+La pulizia opera su una cartella temporanea locale.|Cleanup requires a local temporary folder.
+La cartella temporanea non è accessibile come percorso locale diretto.|The temporary folder is not accessible as a direct local path.
+Avvio manutenzione Windows|Starting Windows maintenance
+ · Attendi qualche minuto. DISM verifica e può riparare i componenti di Windows.| · Allow a few minutes. DISM checks and can repair Windows components.
+ · In attesa di Windows| · Waiting for Windows
+Windows ha concluso il controllo (codice |Windows finished checking (code 
+Manutenzione Windows non disponibile. |Windows maintenance is unavailable. 
+Manutenzione Windows|Windows maintenance
+Ripristino, riparazione di Windows, driver, firmware e ottimizzazione della rete. DISM può richiedere diversi minuti.|System Restore, Windows repair, drivers, firmware and network optimization. DISM can take several minutes.
+Esegui manutenzione|Run maintenance
+Cerca driver per il PC|Find drivers for this PC
+Aggiorna tutti i driver|Update all drivers
+Con Aggiorna tutti i driver autorizzi l’accettazione delle licenze e l’installazione dei driver compatibili offerti da Windows Update.|Update all drivers authorizes license acceptance and installation for compatible drivers offered by Windows Update.
+Protezione sistema|System Protection
+Consenti l’installazione automatica di BIOS e firmware UEFI|Allow automatic BIOS and UEFI firmware installation
+InfoAzi Cleaner potrà affidare a Windows Update i firmware UEFI compatibili quando il PC è alimentato e la protezione BitLocker risulta disattivata. Windows può completare l’aggiornamento al prossimo riavvio. Durante quell’operazione lascia il PC collegato alla corrente.\n\nVuoi attivare questa funzione?|InfoAzi Cleaner can use Windows Update to install compatible UEFI firmware when the PC is plugged in and BitLocker protection is off. Windows may finish the update on the next restart. Keep the PC plugged in during the update.\n\nEnable this feature?
+Aggiornamento firmware|Firmware update
+Windows ha negato il salvataggio della preferenza.|Windows did not allow the preference to be saved.
+Resoconto della manutenzione Windows|Windows maintenance report
+Resoconto aggiornato.|Report updated.
+La nuova versione richiede l’accettazione delle condizioni aggiornate. Aprire la pagina di download?|The new version requires acceptance of updated terms. Open the download page?
+Aggiornamento InfoAzi|InfoAzi update
+Aggiornamento completato · versione {0}|Update complete · version {0}
+Passaggio dalla versione {0} alla {1}.|Updating from version {0} to {1}.
+Avanzamento dell’aggiornamento|Update progress
+Scaricamento dell’aggiornamento…|Downloading the update…
+Aggiornamento in corso. InfoAzi si riaprirà al termine.|Updating InfoAzi. The app will reopen when the update finishes.
+Aggiornamento completato. Riapertura di InfoAzi…|Update complete. Reopening InfoAzi…
+Aggiornamento non completato.|The update did not complete.
+Aggiornamento non completato. Riapri InfoAzi per riprovare.|The update did not complete. Reopen InfoAzi to try again.
+Riavvia Windows per completare l’aggiornamento.|Restart Windows to finish the update.
+Un altro aggiornamento InfoAzi è in corso.|Another InfoAzi update is already running.
+Chiudi la vecchia finestra di InfoAzi e riapri il programma per riprovare.|Close the previous InfoAzi window and reopen the app to try again.
+Non è stato possibile riaprire InfoAzi.|InfoAzi could not reopen.
+Apri InfoAzi dal menu Start.|Open InfoAzi from the Start menu.
+Windows Installer non si è avviato.|Windows Installer did not start.
+Codice di Windows Installer: {0}.|Windows Installer code: {0}.
+Manifesto troppo lungo.|The update manifest is too long.
+Manifesto non valido.|Invalid update manifest.
+Firma dell’aggiornamento non valida.|Invalid update signature.
+Dati dell’aggiornamento non validi.|Invalid update metadata.
+Risposta del server non valida.|Invalid server response.
+Download troppo grande.|The download is too large.
+Cartella dell’aggiornamento reindirizzata.|The update folder was redirected.
+Il setup scaricato non corrisponde alla versione pubblicata.|The downloaded installer does not match the published release.
+Versione |Version 
+ disponibile. Riapri la suite al termine dell’installazione.| is available. Reopen the suite when installation finishes.
+Salta per ora|Skip for now
+Download in corso.|Downloading.
+Aggiornamento rimandato. La suite si apre con la versione installata.|Update postponed. The suite will open with the installed version.
+Annullamento del download.|Canceling the download.
+Apri lo strumento da Esplora file e conferma la richiesta di Windows per avviarlo come amministratore.|Open the tool in File Explorer and approve the Windows prompt to run it as administrator.
+Per operare sul profilo corretto, accedi a Windows con un account amministratore e riapri lo strumento con quello stesso account.|Sign in to Windows with an administrator account and reopen the tool as that account to use the correct profile.
+InfoAzi Ottimizzazioni Windows|InfoAzi Windows Utilities
+Continua senza chiudere|Continue without closing apps
+Forzare la chiusura delle app?|Force apps to close?
+Seleziona le applicazioni da chiudere. Le modifiche non salvate potrebbero andare perse.\n|Select the apps to close. Unsaved changes may be lost.\n
+Puoi continuare la manutenzione lasciando aperte le applicazioni.|You can continue maintenance with the apps open.
+Forza chiusura selezionate|Force close selected apps
+Applicazioni aperte che puoi scegliere di chiudere|Running apps you can choose to close
+Applicazione|Application
+Finestra|Window
+La chiusura può interessare più finestre della stessa applicazione.|Closing an app may close all of its windows.
+ — app cambiata o non più disponibile.| — app changed or is no longer available.
+ — app chiusa.| — app closed.
+ — chiusura in attesa.| — waiting for the app to close.
+ — app già chiusa.| — app already closed.
+ — app non più disponibile.| — app no longer available.
+ — chiusura non riuscita. | — could not close the app. 
+Cartella vuota|Empty folder
+Cartella|Folder
+Nel primo livello|At the top level
+File più grande|Largest file
+Gruppo |Group 
+ file| files
+Analizza lo spazio, cerca duplicati, cartelle vuote o nomi. I risultati si aprono in Esplora file.|Check disk usage, find duplicates, locate empty folders or search by name. Open results in File Explorer.
+Cartella da analizzare|Folder to scan
+Scegli cartella|Choose folder
+Tipo di analisi|Scan type
+Spazio e file grandi|Disk usage and large files
+File duplicati|Duplicate files
+Cartelle vuote|Empty folders
+Cerca per nome|Search by name
+Nome da cercare|Name to search for
+Analizza|Scan
+Interrompi|Stop
+Mostra cartella|Show folder
+Risultati analisi file e cartelle|File and folder scan results
+Risultato|Result
+Percorso|Location
+Indica una cartella locale e, per la ricerca, un nome.|Choose a local folder. For a name search, also enter a name.
+Analisi in corso…|Scanning…
+{0} risultati mostrati · {1} elementi saltati|{0} results shown · {1} items skipped
+ oltre il limite| beyond the limit
+ · Fino a 30 voci principali e 100 file| · Up to 30 top-level items and 100 files
+Analisi interrotta.|Scan stopped.
+Prestazioni Windows|Windows performance
+Controlla la memoria e lo spazio libero. Usa gli strumenti di Windows\nper gestire le app all’avvio e ottimizzare le unità.|Check memory and free space. Use Windows tools\nto manage startup apps and optimize drives.
+&Aggiorna|&Refresh
+&Libera RAM|Free &memory
+App all’&avvio|&Startup apps
+App installate|Installed apps
+&Gestione attività|&Task Manager
+&Ottimizza unità|&Optimize drives
+Aggiorna app con &WinGet|Update apps with &WinGet
+Memoria, archiviazione e processi|Memory, storage and processes
+Lettura delle risorse di sistema…|Reading system resources…
+Aggiornato alle |Updated at 
+Memoria disponibile: {0} su {1}|Available memory: {0} of {1}
+Spazio disponibile su {0}: {1} su {2}|Free space on {0}: {1} of {2}
+Processi con più memoria in uso al momento|Processes using the most memory
+Strumento Windows aperto.|Windows tool opened.
+Libera memoria RAM|Free up memory
+Puoi chiedere la chiusura normale di un’app aperta.\nSe ci sono modifiche, l’app può chiederti di salvarle.|You can ask an open app to close normally.\nThe app may ask you to save any changes.
+&Aggiorna elenco|&Refresh list
+&Chiudi app selezionata|&Close selected app
+Attendo la chiusura. Passa all’app se ti chiede di salvare.|Waiting for the window to close. Switch to the app if it asks you to save.
+Richiesta di chiusura non riuscita.|Could not request window closure.
+La finestra selezionata è stata chiusa.|The selected window closed.
+La finestra è ancora aperta. Controlla se l’app aspetta una conferma o il salvataggio.|The window is still open. Check whether the app is waiting for confirmation or for you to save.
+La finestra selezionata era già chiusa.|The selected window was already closed.
+L’app è cambiata. Selezionala di nuovo dall’elenco aggiornato.|The app changed. Select it again from the refreshed list.
+Windows non ha accettato la richiesta per questa finestra.|Windows did not accept the request for this window.
+Applicazioni con finestra aperta|Apps with an open window
+{0} applicazioni con finestra aperta.|{0} apps with an open window.
+Chiedere la chiusura di |Ask this app to close: 
+Richiesta inviata. Controlla se l’app ti chiede di salvare.|Request sent. Check whether the app asks you to save.
+L’app non ha accettato la chiusura normale.|The app declined the request to close normally.
+L’app non è più in esecuzione.|The app is no longer running.
+L’app non è più disponibile.|The app is no longer available.
+Aggiorna le app riconosciute da WinGet, anche se la versione installata è sconosciuta. Accetta in automatico le condizioni delle sorgenti e dei pacchetti.|Updates apps found by WinGet, even when their installed version is unknown. Automatically accepts source and package terms.
+WinGet non è disponibile. Serve App Installer di Microsoft.|WinGet is unavailable. Install Microsoft App Installer.
+WinGet non si è avviato.|WinGet did not start.
+WinGet ha concluso il controllo e gli aggiornamenti disponibili.|WinGet finished checking for and installing available updates.
+WinGet ha terminato con codice 0x|WinGet exited with code 0x
+. Consulta il resoconto per i dettagli.|. See the report for details.
+Profili energetici|Power plans
+Scegli se privilegiare i consumi o le prestazioni del PC.|Choose between lower power use and maximum performance.
+Sotto carica puoi scegliere le prestazioni massime. A batteria il risparmio parte al 49%.|You can use maximum performance while plugged in. Battery saving starts at 49%.
+Profilo|Plan
+Profilo energetico|Power plan
+Risparmio desktop|Desktop power saving
+Dinamico portatile|Dynamic laptop
+Prestazioni massime|Maximum performance
+Ufficio|Office
+Gaming|Gaming
+Lettura|Reading
+Massimo risparmio|Maximum power saving
+Scegli un profilo e confronta i valori con il piano Windows attivo.|Choose a profile and compare its settings with your active Windows plan.
+Per documenti, browser e videochiamate. Buona reattività con consumi moderati.|For documents, browsing and calls. Responsive with moderate power use.
+Priorità alle prestazioni con l’alimentatore collegato. A batteria limita i consumi.|Prioritizes performance when plugged in and limits power use on battery.
+Consuma meno con carichi leggeri e lascia più tempo per leggere prima di spegnere lo schermo.|Uses less power for light tasks and gives you more time to read before the screen turns off.
+Limita CPU, boost e luminosità. A batteria imposta il risparmio di Windows al 100%.|Limits CPU speed, boost and brightness. Sets the Windows Energy Saver threshold to 100% on battery.
+Priorità alle prestazioni quando il PC è collegato alla corrente.|Prioritizes performance while the PC is plugged in.
+Riduce i consumi sulla rete elettrica.|Reduces power use when plugged in.
+Risparmio calibrato a batteria, con soglia al 49%.|Balanced power saving on battery, with a 49% threshold.
+&Applica profilo|&Apply plan
+A&nteprima|Pre&view
+&Ripristina|&Restore
+Impostazioni ed esito|Settings and results
+Lettura delle impostazioni…|Reading settings…
+Aggiornamento del profilo…|Updating power plan…
+Valori letti dal piano attivo di questo PC.|These values come from the active power plan.
+Operazione completata.|Operation completed.
+Operazione completata con limitazioni.|Operation completed with limitations.
+Operazione non riuscita. Controlla il messaggio qui sopra.|Operation failed. See the message above.
+Se Windows richiede permessi aggiuntivi, riapri l’eseguibile con “Esegui come amministratore”.|If Windows requires additional permissions, reopen the app with Run as administrator.
+Impossibile eseguire l’operazione.|The operation could not run.
+PC desktop · alimentazione di rete|Desktop PC · AC power
+carica non disponibile|charge unavailable
+alimentatore collegato|plugged in
+alimentazione a batteria|on battery
+alimentazione non rilevata|power source unknown
+Batteria |Battery 
+Windows PowerShell 5.1 non è disponibile su questo PC.|Windows PowerShell 5.1 is unavailable on this PC.
+Lo script integrato non è disponibile.|The embedded script is unavailable.
+Backup pianificato|Scheduled backup
+Piano di backup|Backup plan
+Pianificazione|Schedule
+Scegli quando eseguire il backup automatico, poi salva la pianificazione.|Choose when to run automatic backups, then save the schedule.
+Selezione|Selection
+Doppio clic per aprire. Usa Ctrl o Maiusc per selezionare più elementi.|Double-click to open. Use Ctrl or Shift to select multiple items.
+{0} elementi selezionati|{0} items selected
+manuale |manual 
+Aggiungi file e cartelle di origine, poi scegli la cartella di destinazione.|Add source files and folders, then choose a destination folder.
+File e cartelle di origine|Source files and folders
+Sfoglia origine|Browse source
+Modifica origine|Edit source
+Rimuovi dalla lista|Remove from list
+Destinazione|Destination
+Cartella di destinazione|Destination folder
+Sfoglia destinazione|Browse destination
+Rileva disco esterno|Detect external drive
+Frequenza|Frequency
+Frequenza del backup|Backup frequency
+Ogni giorno|Every day
+Ogni settimana|Every week
+Giorno della settimana|Day of week
+Domenica|Sunday
+Lunedì|Monday
+Martedì|Tuesday
+Mercoledì|Wednesday
+Giovedì|Thursday
+Venerdì|Friday
+Sabato|Saturday
+Ora|Time
+Ora del backup|Backup time
+Esegui anche all’accesso a Windows|Also run at Windows sign-in
+Avvia ora|Run now
+Salva pianificazione|Save schedule
+Sospendi|Pause
+Aggiorna esito|Refresh results
+Ultimo esito del backup|Latest backup result
+Ultimo esito|Latest result
+Ricerca dei dischi esterni collegati…|Finding connected external drives…
+Il rilevamento tarda a rispondere. Riprova.|Drive detection timed out. Try again.
+Nessun disco esterno rilevato. Collega un’unità e riprova.|No external drive found. Connect a drive and try again.
+Selezione del disco annullata.|Drive selection canceled.
+Disco esterno selezionato. Puoi scegliere una sottocartella con Sfoglia destinazione.|External drive selected. Use Browse destination to choose a subfolder.
+Il percorso è già presente nelle origini.|This path is already in your sources.
+I percorsi sono già presenti nelle origini.|These paths are already in your sources.
+Elementi aggiunti: |Items added: 
+In attesa della prima esecuzione.|Waiting for the first run.
+Backup in corso…|Backup in progress…
+Windows non ha completato l’avvio manuale (codice 0x|Windows could not start the manual backup (code 0x
+Pianificazione da configurare.|A schedule has not been set.
+Consulta l’esito dell’ultimo backup.|See the latest backup result.
+Pianificazione sospesa.|Schedule paused.
+Pianificazione attiva.|Schedule active.
+Prossima esecuzione |Next run 
+Aggiornamento della pianificazione…|Updating the schedule…
+Non ci sono pianificazioni da sospendere.|There is no schedule to pause.
+Avvio del backup…|Starting backup…
+Salvataggio della pianificazione…|Saving schedule…
+Backup avviato. L’esito si aggiorna in questa finestra.|Backup started. This window will show the result.
+Pianificazione salvata.|Schedule saved.
+Aggiungi un file o una cartella di origine.|Add a source file or folder.
+Scegli la cartella di destinazione.|Choose a destination folder.
+Collega l’unità di backup scelta oppure cambia destinazione.|Connect the backup drive or choose another destination.
+Scegli una destinazione esterna alle cartelle di origine.|Choose a destination outside the source folders.
+Installa la suite per avviare il backup.|Install the suite to run backups.
+Un backup InfoAzi è già in corso.|An InfoAzi backup is already running.
+InfoAzi · Backup incrementale|InfoAzi · Incremental backup
+Dischi esterni rilevati|External drives found
+Scegli l’unità da usare come destinazione.|Select a drive to use as the destination.
+Dischi esterni|External drives
+Usa questo disco|Use this drive
+Annulla|Cancel
+Seleziona una cartella locale con un percorso completo.|Select a local folder using its full path.
+Percorso locale non valido.|Invalid local path.
+La cartella di rete non è accessibile o è un collegamento.|The network folder is inaccessible or is a link.
+Cartella   |Folder   
+Destinazione non valida.|Invalid destination.
+Scegli una destinazione locale o SMB.|Choose a local or SMB destination.
+Backup incrementale|Incremental backup
+Piano di backup assente o non valido.|Backup plan missing or invalid.
+Collega l’unità di backup usata nel piano e premi Riprova.|Connect the backup drive for this plan and select Retry.
+InfoAzi · Unità di backup scollegata|InfoAzi · Backup drive disconnected
+Unità di destinazione scollegata o non disponibile.|The destination drive is disconnected or unavailable.
+L’unità di backup è stata scollegata.|The backup drive was disconnected.
+Backup completato.|Backup complete.
+Backup parziale.|Backup partially completed.
+ file copiati · | files copied · 
+ invariati · | unchanged · 
+ elementi saltati.| items skipped.
+Se hai usato un’unità esterna, puoi rimuoverla in sicurezza da Windows.|If you used an external drive, you can now safely eject it in Windows.
+Backup non completato. |Backup did not complete. 
+Origine sulla stessa unità del backup.|The source is on the backup drive.
+La destinazione si trova nella cartella di origine.|The destination is inside the source folder.
+Origine non disponibile come file.|The source is unavailable as a file.
+Il percorso del file è cambiato.|The file path changed.
+Destinazione reindirizzata.|The destination was redirected.
+Questo PC|This PC
+Livello superiore|Up one level
+Apri percorso|Open location
+Usa questa cartella|Use this folder
+Usa cartella aperta|Use open folder
+Usa selezionato|Use selected item
+Aggiungi selezionati|Add selected items
+Utente FTPS|FTPS username
+Password FTPS|FTPS password
+Sottocartelle e unità|Subfolders and drives
+File, cartelle e unità|Files, folders and drives
+Lettura del percorso…|Reading location…
+Il percorso tarda a rispondere. Puoi riprovare o sceglierne un altro.|The location is taking a long time to respond. Try again or choose another location.
+Nessun elemento da mostrare.|No items to show.
+Apri una sottocartella o usa il percorso visualizzato.|Open a subfolder or use the current location.
+Apri una cartella con doppio clic o aggiungi gli elementi selezionati.|Double-click a folder to open it, or add the selected items.
+Documenti|Documents
+Scegli come destinazione una cartella locale o una condivisione SMB.|Choose a local folder or SMB share as the destination.
+Impossibile leggere le condivisioni SMB (codice |Could not read the SMB shares (code 
+). Puoi indicare il percorso completo.|). You can enter the full path.
+Disco esterno|External drive
+Usa un indirizzo come ftps://server/cartella, con le credenziali nei campi dedicati.|Use an address like ftps://server/folder and enter credentials in the designated fields.
+Indica un file sul server FTP.|Choose a file on the FTP server.
+Le credenziali richiedono FTPS e un nome utente valido.|Credentials require FTPS and a valid username.
+FTP richiede curl incluso in Windows.|FTP requires the version of curl included in Windows.
+Il server FTP ha restituito più dati del previsto.|The FTP server returned more data than expected.
+Accesso FTP non riuscito (curl |FTP access failed (curl 
+Il file FTP non è più disponibile.|The FTP file is no longer available.
+Destinazione FTP reindirizzata.|The FTP destination was redirected.
+File FTP incompleto.|Incomplete FTP file.
+Logo InfoAzi|InfoAzi logo
+Logo InfoAzi non disponibile.|The InfoAzi logo is unavailable.
+infoazi.net · Sviluppato da Beppe Del Sole|infoazi.net · Developed by Beppe Del Sole
+Sito InfoAzi. Sviluppato da Beppe Del Sole.|InfoAzi website. Developed by Beppe Del Sole.
+Apri https://www.infoazi.net nel browser.|Open https://www.infoazi.net in your browser.
+Sito InfoAzi|InfoAzi website
+Apri una cartella con un doppio clic oppure selezionala direttamente come destinazione.|Double-click a folder to open it, or select it directly as the destination.
+Apri una cartella con un doppio clic. Per aggiungere più file o cartelle usa Ctrl o Maiusc.|Double-click a folder to open it. Hold Ctrl or Shift to add multiple files or folders.
+Percorso di rete|Network location
+Inserisci un percorso SMB come \\server\condivisione.|Enter an SMB path such as \\server\share.
+Inserisci un percorso SMB o un indirizzo FTP/FTPS.|Enter an SMB path or an FTP/FTPS address.
+Cerca anche nelle sottocartelle|Search subfolders
+Usa cartella selezionata|Use selected folder
+Verifica dei percorsi selezionati…|Checking selected locations…
+Il file selezionato non è disponibile per il backup.|The selected file is unavailable for backup.
+Seleziona una cartella nell’elenco oppure usa quella aperta.|Select a folder from the list or use the current folder.
+Risultati: {0}.|Results: {0}.
+Ricerca in corso nelle sottocartelle…|Searching subfolders…
+Prima di iniziare|Before you start
+Puoi continuare con le scelte consigliate oppure cambiare queste opzioni.|Continue with the recommended choices or change these options.
+Tutti i browser selezionati sono chiusi.|All selected browsers are closed.
+Browser aperti: |Open browsers: 
+Chiudili e ricontrolla, oppure prosegui per saltare le cache ancora in uso.|Close them and check again, or continue and skip any caches still in use.
+Svuota Download definitivamente, inclusi i file personali|Permanently empty Downloads, including personal files
+Spunta solo le app da chiudere forzatamente. Salva prima le modifiche.|Select only apps you want to force close. Save any changes first.
+Pulizia annullata.|Cleanup canceled.
+Collega l’unità del piano. Il backup partirà automaticamente appena Windows la rileva.|Connect the planned drive. Backup will start automatically when Windows detects it.
+La ricerca tarda a rispondere. Apri una sottocartella e cerca lì.|The search is taking too long. Open a subfolder and search there.
+ Ricerca parziale. Apri una sottocartella per restringerla.| Partial search. Open a subfolder to narrow it down.
+Download|Downloads
+Il contenuto di Download può includere file personali. Se scegli di svuotarlo, i file rimovibili saranno eliminati definitivamente.|Downloads may contain personal files. If you choose to empty it, removable files will be permanently deleted.
+Mantieni Download|Keep Downloads
+Svuota Download|Empty Downloads
+Errore: {0}|Error: {0}
+Un criterio di Windows impedisce di configurare Protezione sistema.|A Windows policy prevents configuration of System Protection.
+>Attivazione di Protezione sistema richiesta per {0}|Requested System Protection for {0}
+>Punto di ripristino verificato (n. {0}, creato nelle ultime 24 ore).|Restore point verified (no. {0}, created in the past 24 hours).
+Riavvio necessario. Riavvia Windows quando ti è comodo.|A restart is needed. Restart Windows when convenient.
+Il controllo di Windows è già stato completato negli ultimi dieci minuti.|The Windows check finished within the last ten minutes.
+Manutenzione rimandata. Occorrono almeno 5 GB liberi sul disco di sistema.|Maintenance postponed. The system drive needs at least 5 GB of free space.
+DISM: controllo dei componenti di Windows|DISM: checking Windows components
+Controllo dei componenti di Windows.|Checking Windows components.
+DISM: riparazione dei componenti di Windows|DISM: repairing Windows components
+Danni rilevati. Riparazione dei componenti di Windows.|Corruption found. Repairing Windows components.
+SFC: verifica dei file protetti di Windows|SFC: checking protected Windows files
+Verifica e riparazione dei file protetti di Windows con SFC.|Checking and repairing protected Windows files with SFC.
+DISM: pulizia dei componenti di Windows|DISM: cleaning up Windows components
+Pulizia dei componenti sostituiti dagli aggiornamenti di Windows.|Removing components superseded by Windows updates.
+Windows Update: ricerca dei driver compatibili|Windows Update: looking for compatible drivers
+Ricerca di driver e firmware compatibili sul servizio Windows Update configurato.|Looking for compatible drivers and firmware through the configured Windows Update service.
+Windows Update non offre driver o firmware per questo PC.|Windows Update is not offering drivers or firmware for this PC.
+>{0} - {1} (gestito dalla sezione firmware)|{0} - {1} (handled by firmware settings)
+>{0} - {1} (driver facoltativo, selezionabile in Windows Update)|{0} - {1} (optional driver, available in Windows Update)
+>{0} - {1} (versione di anteprima, consultabile in Windows Update)|{0} - {1} (preview version, listed in Windows Update)
+>{0} - {1} (il pacchetto richiede interazione, disponibile in Windows Update)|{0} - {1} (requires interaction, available in Windows Update)
+>{0} - {1} (disponibile per verifica in Windows Update)|{0} - {1} (available for review in Windows Update)
+>{0} - {1} (richiede di accettare le condizioni in Windows Update)|{0} - {1} (accept the terms in Windows Update)
+Ulteriori aggiornamenti rimandati fino al riavvio.|Further updates are postponed until restart.
+Aggiornamento rimandato. Controlla alimentazione e riavvio in Windows Update.|Update postponed. Check AC power and restart requirements in Windows Update.
+>Firmware rimandato - {0}|Firmware postponed - {0}
+Windows Update: approvazione delle condizioni dei driver|Windows Update: accepting driver package terms
+Windows Update non ha confermato l’accettazione.|Windows Update did not confirm acceptance.
+>Driver saltato - {0} ({1})|Driver skipped - {0} ({1})
+Windows Update: download degli aggiornamenti|Windows Update: downloading updates
+>Download non completato - {0} (codice {1})|Download incomplete - {0} (code {1})
+Installazione rimandata dopo il download.|Installation postponed after download.
+Windows Update è occupato o in attesa di riavvio.|Windows Update is busy or waiting for a restart.
+Windows Update: installazione degli aggiornamenti|Windows Update: installing updates
+>Installato tramite Windows Update - {0}|Installed through Windows Update - {0}
+>Completamento da verificare in Windows Update - {0} (codice {1}, HRESULT {2})|Check completion in Windows Update - {0} (code {1}, HRESULT {2})
+Windows Update richiede un riavvio per completare gli aggiornamenti.|Windows Update needs a restart to finish installing updates.
+Una manutenzione InfoAzi è già in corso.|InfoAzi maintenance is already running.
+Collega il PC alla corrente per aggiornare i driver.|Plug in the PC to update drivers.
+Riavvia Windows prima di aggiornare i driver.|Restart Windows before updating drivers.
+Protezione sistema: verifica del punto di ripristino|System Protection: checking for a restore point
+>Driver rimandati. Punto di ripristino non verificato. {0}|Driver updates postponed. A restore point could not be verified. {0}
+>Ripristino - {0}|System Restore - {0}
+Manutenzione e installazione rimandate. Collega il PC alla corrente.|Maintenance and installation postponed. Plug in the PC.
+Riavvia Windows prima di eseguire la manutenzione.|Restart Windows before running maintenance.
+Riparazione e installazione tramite Windows Update rinviate. Serve un punto di ripristino verificato.|Repair and Windows Update installation are postponed until a restore point is verified.
+>Manutenzione Windows - {0}|Windows maintenance - {0}
+La ricerca driver è già stata completata negli ultimi dieci minuti.|The driver search finished within the last ten minutes.
+Da verificare|Needs review
+Firmware da verificare|Firmware needs review
+Firmware UEFI|UEFI firmware
+attivazione necessaria nella suite|enable firmware updates in InfoAzi
+collega il PC alla corrente|plug in the PC
+stato della batteria non verificabile|battery status could not be verified
+batteria al 50% o superiore richiesta|battery must be at least 50%
+protezione BitLocker attiva sul disco di sistema|BitLocker is active on the system drive
+stato di BitLocker non verificabile|BitLocker status could not be verified
+>Errore: {0}|Error: {0}
+Nessun profilo di risparmio creato da questo script da ripristinare.|There is no InfoAzi power plan to restore.
+Piano energetico precedente ripristinato.|The previous power plan was restored.
+Esportazione di sicurezza non riuscita. Il piano precedente è ancora disponibile in Windows.|The backup export failed. The previous plan is still available in Windows.
+>Profilo attivo - {0}.|Active power plan - {0}.
+Windows applica automaticamente il risparmio quando passi a batteria.|Windows automatically applies power saving when you switch to battery.
+>Impostazioni verificate: {0} su {1}. Il piano precedente è disponibile con Ripristina.|Verified settings: {0} of {1}. Use Restore to return to the previous plan.
+Categorie degli strumenti|Tool categories
+Logo InfoAzi Service Desk|InfoAzi Service Desk logo
+Pulizia, manutenzione e backup per Windows|Cleanup, maintenance and backup for Windows
+Pulizia e spazio|Cleanup and storage
+Sistema e prestazioni|System and performance
+Backup e file|Backup and files
+Libera spazio sul disco|Free up disk space
+Stima lo spazio recuperabile e scegli cosa pulire.|Estimate recoverable space and choose what to clean.
+Pulizia approfondita|Deep cleanup
+Residui obsoleti e scansione completa Microsoft Defender.|Obsolete files and a Microsoft Defender full scan.
+Funzione facoltativa. Esamina i residui da rimuovere oppure esegui una scansione antivirus completa con Microsoft Defender.|Optional feature. Review obsolete files to remove or run a full Microsoft Defender antivirus scan.
+Analizza residui obsoleti|Scan for obsolete files
+Scansione completa Defender|Defender full scan
+Apri Sicurezza di Windows|Open Windows Security
+Elimina i file selezionati|Delete selected files
+File obsoleti da verificare|Obsolete files to review
+Resoconto della pulizia approfondita|Deep cleanup report
+Temporanei utente oltre 30 giorni|User temporary files older than 30 days
+Dump di arresto oltre 30 giorni|Crash dumps older than 30 days
+Rapporti di errore utente oltre 60 giorni|User error reports older than 60 days
+Temporanei Windows oltre 30 giorni|Windows temporary files older than 30 days
+Rapporti di errore di sistema oltre 60 giorni|System error reports older than 60 days
+Analisi dei residui in corso…|Scanning for obsolete files…
+{0} file in anteprima su {1} idonei · {2} nella lista. Seleziona i file da rimuovere.|Previewing {0} of {1} eligible files · {2} listed. Select files to remove.
+Cartelle non accessibili: {0}.|Inaccessible folders: {0}.
+Eliminare definitivamente i {0} file selezionati ({1})?|Permanently delete the {0} selected files ({1})?
+Rimozione dei file selezionati…|Removing selected files…
+{0} file rimossi · {1} liberati · {2} saltati perché in uso, protetti o cambiati.|{0} files removed · {1} freed · {2} skipped because they are in use, protected, or changed.
+Aggiornare le definizioni e avviare la scansione completa? La scansione può durare a lungo. Microsoft Defender gestisce le minacce con le impostazioni di protezione correnti.|Update definitions and start the full scan? The scan can take a long time. Microsoft Defender handles threats using the current protection settings.
+Verifica dello stato di Microsoft Defender…|Checking Microsoft Defender status…
+Apri Sicurezza di Windows dal menu Start e scegli Protezione da virus e minacce.|Open Windows Security from the Start menu and choose Virus & threat protection.
+Aggiornamento delle definizioni Microsoft Defender…|Updating Microsoft Defender definitions…
+Scansione completa Microsoft Defender in corso…|Microsoft Defender full scan in progress…
+Microsoft Defender non ha completato il comando. Controlla Sicurezza di Windows.|Microsoft Defender did not complete the command. Check Windows Security.
+Microsoft Defender non è l’antivirus attivo. Apri Sicurezza di Windows per verificare il provider attivo.|Microsoft Defender is not the active antivirus. Open Windows Security to check the active provider.
+Definizioni aggiornate.|Definitions updated.
+Aggiornamento delle definizioni non riuscito. Usate quelle già disponibili.|Definition update failed. Existing definitions were used.
+Scansione completa terminata.|Full scan completed.
+Scansione completa richiesta. Controlla l’avanzamento in Sicurezza di Windows.|Full scan requested. Check progress in Windows Security.
+Rilevamenti registrati durante la scansione: {0}.|Detections recorded during the scan: {0}.
+Apri Cronologia della protezione per verificare le azioni o la quarantena.|Open Protection history to review actions or quarantine.
+Pulizia del registro|Registry cleanup
+Rimuovi voci di avvio orfane con ripristino.|Remove orphaned startup entries with recovery.
+Disinstalla applicazioni|Uninstall apps
+Disinstalla e controlla cache, log e temporanei residui.|Uninstall apps and check for leftover caches, logs and temporary files.
+Backup in rete o su disco USB con espulsione sicura.|Network and USB backup with safe ejection.
+Espelli USB|Eject USB
+Espelli il disco USB dopo un backup riuscito|Eject the USB drive after a successful backup
+Vuoi espellere l’intero disco USB di destinazione?|Eject the entire destination USB drive?
+Richiesta di espulsione a Windows…|Requesting safe ejection from Windows…
+Espulsione automatica saltata perché il backup è parziale.|Automatic ejection skipped because the backup was partial.
+Espulsione disponibile per un disco USB esterno identificato.|Ejection is available for a verified external USB drive.
+Windows non ha identificato il dispositivo da espellere.|Windows could not identify the device to eject.
+Windows ha rifiutato l’espulsione. Chiudi i file e le app che usano il disco e riprova.|Windows refused to eject the drive. Close the files and apps using it and try again.
+Espulsione non riuscita (codice Windows 0x{0:X}). Usa Rimozione sicura dell’hardware.|Ejection failed (Windows code 0x{0:X}). Use Safely Remove Hardware.
+Unità USB espulsa. Scollegala fisicamente e ricollegala quando serve il prossimo backup.|USB drive ejected. Physically unplug it and reconnect it when the next backup is due.
+Windows ha avviato l’espulsione. Controlla lo stato dell’unità prima di scollegarla.|Windows started ejection. Check the drive status before unplugging it.
+Espulsione non riuscita. |Could not eject the drive. 
+Pulizia automatica del registro disattivata.|Automatic registry cleanup is disabled.
+Pulizia automatica del registro · {0} voci rimosse. Controllo dei candidati su 7 giorni.|Automatic registry cleanup · {0} entries removed. Candidates are checked over 7 days.
+Pulizia del registro interrotta. |Registry cleanup stopped. 
+Voci rimosse e salvate per il ripristino: {0}. Voci saltate: {1}.|Entries removed and saved for recovery: {0}. Entries skipped: {1}.
+Esiste già una voce con questo nome. Ripristino saltato.|An entry with this name already exists. Recovery skipped.
+Voce di avvio ripristinata.|Startup entry restored.
+Pulizia del registro già in corso.|Registry cleanup is already running.
+Controlla le voci di avvio dell’utente che puntano a programmi mancanti. Ogni rimozione ha una copia di ripristino.|Check user startup entries pointing to missing programs. A recovery copy is saved for each removal.
+Cerca voci orfane|Find orphaned entries
+Pulisci automaticamente le voci ancora orfane dopo 7 giorni|Automatically clean entries still orphaned after 7 days
+Rimuovi voci selezionate|Remove selected entries
+Ripristina voce|Restore entry
+Voci orfane|Orphaned entries
+Copie di ripristino|Recovery copies
+Voce di avvio|Startup entry
+Data della copia|Date saved
+Comando registrato|Registered command
+Salvare una copia e rimuovere le voci selezionate?|Save a copy and remove the selected entries?
+Controllo delle voci di avvio…|Checking startup entries…
+Voci orfane rilevate: {0} · Copie di ripristino: {1}|Orphaned entries found: {0} · Recovery copies: {1}
+Il comando registrato non è disponibile. Usa App installate di Windows.|The registered command is unavailable. Use Installed apps in Windows.
+Avvio dal desktop non disponibile. Usa App installate di Windows.|Launch from the desktop is unavailable. Use Installed apps in Windows.
+L’app risulta ancora installata. Completa la disinstallazione e riprova.|The app is still listed as installed. Finish uninstalling it and try again.
+Cartella condivisa con un’app installata. Residui esclusi.|Folder shared with an installed app. Leftovers excluded.
+Nessun residuo idoneo trovato.|No eligible leftovers found.
+Residui rimossi: {0} file · {1} liberati · {2} saltati.|Leftovers removed: {0} files · {1} freed · {2} skipped.
+Avvia la disinstallazione del produttore. Dopo la chiusura del programma di disinstallazione, puoi cercare e rimuovere cache, log e temporanei rimasti.|Run the vendor’s uninstaller. Once it closes, you can find and remove leftover caches, logs and temporary files.
+Cerca applicazione|Search apps
+Aggiorna elenco|Refresh list
+App installate di Windows|Installed apps in Windows
+Disinstalla selezionata|Uninstall selected app
+Verifica residui|Scan for leftovers
+Pulisci residui selezionati|Clean selected leftovers
+Versione|Version
+Editore|Publisher
+Cartella residua|Leftover folder
+Applicazioni installate|Installed apps
+Residui da verificare|Leftovers to review
+Ricerca delle applicazioni installate…|Finding installed apps…
+Applicazioni desktop rilevate: {0}.|Desktop apps found: {0}.
+Avviare la disinstallazione di {0}?|Uninstall {0}?
+Completa la disinstallazione e chiudi la sua finestra, poi premi Verifica residui.|Finish uninstalling the app and close the uninstaller, then select Scan for leftovers.
+Ricerca dei residui dell’app…|Scanning for app leftovers…
+{0} cartelle di {1}. Spunta le voci da pulire.|{0} folders for {1}. Select those you want to clean.
+Eliminare i file residui selezionati?|Delete the selected leftover files?
+Pulizia dei residui selezionati…|Cleaning selected leftovers…
+Rapporti errori in attesa (oltre 30 giorni)|Queued error reports (older than 30 days)
+Rapporti di sistema archiviati (oltre 30 giorni)|Archived system error reports (older than 30 days)
+Cache di Ottimizzazione recapito|Delivery Optimization cache
+Analizza la cache di Windows, i temporanei e i rapporti di errore. Scegli cosa rimuovere e controlla lo spazio prima e dopo.|Scan Windows caches, temporary files and error reports. Choose what to remove and check disk space before and after.
+Analizza spazio|Scan disk space
+Gestisci %TEMP%|Manage %TEMP%
+Libera spazio selezionato|Clean selected categories
+Categorie di pulizia del disco|Disk cleanup categories
+Categoria|Category
+Stima|Estimated size
+Resoconto della pulizia del disco|Disk cleanup report
+{0} · {1} liberi su {2}|{0} · {1} free of {2}
+Spazio del disco di sistema non disponibile.|System drive space unavailable.
+Stima dello spazio recuperabile…|Estimating recoverable space…
+Stima complessiva: {0}. Seleziona le categorie da pulire.|Total estimate: {0}. Select the categories to clean.
+Pulire le categorie selezionate?|Clean the selected categories?
+Pulizia del disco in corso…|Cleaning the disk…
+Cache Windows prima: {0} · dopo: {1}.|Windows cache before: {0} · after: {1}.
+Pulizia del disco terminata. Consulta il resoconto.|Disk cleanup finished. See the report for the results.
+Funzione non disponibile su questo PC. |Feature unavailable on this PC. 
+Cerca i driver di Wi-Fi, Ethernet, audio e chipset nei cataloghi ufficiali disponibili. Aggiorna tutti i driver scarica e installa i pacchetti compatibili.|Search available official catalogs for Wi-Fi, Ethernet, audio and chipset drivers. Update all drivers downloads and installs compatible packages.
+Catalogo Microsoft: ricerca del driver|Microsoft Update Catalog: looking for the driver
+Catalogo Microsoft: download del driver|Microsoft Update Catalog: downloading the driver
+HP: download del driver|HP: downloading the driver
+HP: estrazione del driver|HP: extracting the driver
+Windows: verifica del pacchetto driver|Windows: verifying the driver package
+Windows: installazione del driver|Windows: installing the driver
+Collegamento al driver Microsoft non verificato.|The Microsoft driver link could not be verified.
+Firma o impronta del pacchetto HP non verificata.|HP package signature or checksum could not be verified.
+compatibile|compatible
+versione di Windows non indicata da HP|Windows version not listed by HP
+Catalogo Microsoft diretto disattivato dalle impostazioni di Windows Update.|Direct Microsoft Update Catalog access is disabled by Windows Update settings.
+>HP SoftPaq {0} · {1}: {2} ({3}).|HP SoftPaq {0} · {1}: {2} ({3}).
+>{0} · {1}: versione {2}, nessun driver più recente nel catalogo Microsoft.|{0} · {1}: version {2}, no newer eligible driver in Microsoft Update Catalog.
+>{0} · {1}: versione {2}, candidato Microsoft {3}.|{0} · {1}: version {2}, candidate {3} from Microsoft Update Catalog.
+>Catalogo Microsoft non disponibile per {0}. {1}|Microsoft Update Catalog unavailable for {0}. {1}
+>Catalogo HP SoftPaq non disponibile. {0}|HP SoftPaq catalog unavailable. {0}
+>Controllo dei cataloghi dei componenti non disponibile. {0}|Component catalog search unavailable. {0}
+>Estrazione del driver non riuscita (codice {0}).|Driver extraction failed (code {0}).
+>Pacchetto scartato: compatibilità o firma non verificata - {0}|Package skipped: compatibility or signature could not be verified - {0}
+>Il driver è cambiato durante la ricerca - {0}|The driver changed during the search - {0}
+>Riavvio richiesto - {0}|Restart required - {0}
+>Installazione del driver non riuscita (codice {0}).|Driver installation failed (code {0}).
+>Driver aggiornato - {0} · {1}|Driver updated - {0} · {1}
+>Windows non ha confermato il nuovo driver - {0}|Windows did not confirm the new driver - {0}
+>Driver rimandato - {0}. {1}|Driver postponed - {0}. {1}
+Dispositivi: rilevamento delle periferiche e dei driver|Devices: detecting hardware and drivers
+NVIDIA: ricerca nel catalogo ufficiale GeForce|NVIDIA: searching the official GeForce catalog
+NVIDIA: download del driver grafico verificato|NVIDIA: downloading the graphics driver
+NVIDIA: estrazione e verifica del driver|NVIDIA: extracting and checking the driver
+NVIDIA: installazione del driver compatibile|NVIDIA: installing the compatible driver
+Lenovo: ricerca e installazione dei driver compatibili|Lenovo: finding and installing compatible drivers
+Estrazione dei driver NVIDIA non disponibile su questa versione di Windows.|NVIDIA driver extraction is unavailable on this version of Windows.
+Servono almeno 6 GB liberi per preparare il driver NVIDIA.|At least 6 GB of free space is required to prepare the NVIDIA driver.
+Firma del pacchetto NVIDIA non verificata.|The NVIDIA package signature could not be verified.
+Firma del catalogo driver NVIDIA non verificata.|The NVIDIA driver catalog signature could not be verified.
+Il pacchetto NVIDIA non contiene un driver univoco per questa periferica.|The NVIDIA package does not contain a unique driver for this device.
+Il driver NVIDIA richiede un riavvio per completare l’installazione.|The NVIDIA driver requires a restart to complete installation.
+Windows non ha confermato il nuovo driver NVIDIA.|Windows did not confirm the new NVIDIA driver.
+Per i driver specifici di questo modello HP, il pulsante Produttore apre HP Support Assistant.|For drivers specific to this HP model, Manufacturer opens HP Support Assistant.
+Per il catalogo Lenovo serve Commercial Vantage con SU Helper. Apri il pulsante Produttore.|The Lenovo catalog requires Commercial Vantage with SU Helper. See Manufacturer.
+Il catalogo Lenovo può eseguire il controllo e il download nella sessione Aggiorna tutti i driver.|The Lenovo catalog can scan and download during Update all drivers.
+Ricerca e installazione affidate a Lenovo Commercial Vantage. Il risultato è disponibile nella cronologia Lenovo.|Lenovo Commercial Vantage will scan and install. Results are available in Lenovo's update history.
+>  Periferica - {0} · {1}|  Device - {0} · {1}
+>Periferiche presenti con ID hardware: {0}. Driver mancanti: {1}.|Devices with hardware IDs: {0}. Missing drivers: {1}.
+>Inventario delle periferiche incompleto. {0}|Device inventory incomplete. {0}
+>Estrazione NVIDIA non riuscita (codice {0}).|NVIDIA extraction failed (code {0}).
+>Installazione NVIDIA non riuscita (codice {0}).|NVIDIA installation failed (code {0}).
+>Driver grafico NVIDIA installato - {0}|Installed NVIDIA graphics driver - {0}
+>Catalogo NVIDIA: nessun pacchetto verificato - {0}|NVIDIA catalog: no verified package - {0}
+>NVIDIA - {0}: installato {1}, catalogo {2}|NVIDIA - {0}: installed {1}, catalog {2}
+>Canale NVIDIA non disponibile. {0}|NVIDIA source unavailable. {0}
+>Sessione driver Lenovo non avviata (codice {0}).|The Lenovo driver session did not start (code {0}).
+Produttore|Manufacturer
+Produttore non riconosciuto.|Manufacturer not recognized.
+Driver del produttore|Manufacturer drivers
+Apri i driver ufficiali per il PC. Dove disponibile, lo strumento del produttore può cercare e installare gli aggiornamenti via Internet.|Open the official drivers for your PC. Where available, the manufacturer tool can find and install updates online.
+Driver ufficiali|Official drivers
+Strumento del produttore|Manufacturer tool
+Dispositivi: ricerca dei driver mancanti|Devices: looking for missing drivers
+Dell: ricerca online e verifica di compatibilità|Dell: checking online for compatible drivers
+Dell: download e installazione dei driver|Dell: downloading and installing drivers
+HP: ricerca online e verifica di compatibilità|HP: checking online for compatible drivers
+HP: download e installazione dei driver|HP: downloading and installing drivers
+Windows non segnala dispositivi presenti con driver mancante.|Windows found no connected devices with missing drivers.
+>Driver mancante - {0} · {1}|Missing driver - {0} · {1}
+>Controllo dei driver mancanti non disponibile. {0}|Missing driver check unavailable. {0}
+>Identificazione del PC non disponibile. {0}|Could not identify the PC. {0}
+>Produttore e modello - {0}|Manufacturer and model - {0}
+Per questo HP usa l’app HP o HP Support Assistant. Il pulsante Produttore apre il supporto ufficiale.|Use the HP app or HP Support Assistant for this HP. Manufacturer opens official support.
+Per questo modello la ricerca del produttore si avvia dal pulsante Produttore.|For this model, select Manufacturer to find drivers from its official support site.
+>Firma del produttore non verificata - {0}|Manufacturer signature could not be verified - {0}
+>Strumento OEM non trovato - {0}. Apri il supporto ufficiale dal pulsante Produttore.|OEM tool not found - {0}. Select Manufacturer to open official support.
+>Resoconto OEM - {0}|OEM report - {0}
+>Ricerca Dell terminata (codice {0}).|Dell scan finished (code {0}).
+>Installazione Dell terminata (codice {0}).|Dell installation finished (code {0}).
+>Ricerca HP terminata (codice {0}).|HP scan finished (code {0}).
+>Installazione HP terminata (codice {0}).|HP installation finished (code {0}).
+Dell non offre driver applicabili per questo PC.|Dell offers no applicable drivers for this PC.
+HP non offre driver applicabili per questo PC.|HP offers no applicable drivers for this PC.
+Alcuni driver HP richiedono installazione manuale.|Some HP drivers require manual installation.
+>Canale del produttore non disponibile. {0}|Manufacturer channel unavailable. {0}
+Riavvia Windows prima di proseguire con gli aggiornamenti dei driver.|Restart Windows before continuing with driver updates.
+Privacy Internet|Internet privacy
+Configura Quad9 e la rotazione MAC Wi-Fi.|Configure Quad9 and Wi-Fi MAC rotation.
+Rete e VPN|Network and VPN
+VPN Tailscale|Tailscale VPN
+Crea una rete privata e collega i tuoi dispositivi.|Create a private network and connect your devices.
+Collega questo PC a Tailscale per raggiungere i tuoi dispositivi anche da fuori casa o ufficio.|Connect this PC to Tailscale to reach your devices from outside your home or office.
+WinGet non è disponibile. Apri il download ufficiale di Tailscale.|WinGet is unavailable. Open the official Tailscale download page.
+Installazione non completata. Apri il download ufficiale di Tailscale.|Installation did not complete. Open the official Tailscale download page.
+Tailscale non è installato.|Tailscale is not installed.
+Collega questo PC|Connect this PC
+Aggiorna stato|Refresh status
+Gestisci rete|Manage network
+Download Tailscale|Download Tailscale
+Indirizzo VPN di questo PC|VPN address of this PC
+Dispositivi della rete privata|Devices on your private network
+Dispositivo|Device
+Indirizzo VPN|VPN address
+Stato|Status
+Verifica dello stato di Tailscale…|Checking Tailscale status…
+Operazione Tailscale non completata. Aggiorna lo stato e riprova.|Tailscale could not complete the operation. Refresh the status and try again.
+Download e installazione di Tailscale in corso…|Downloading and installing Tailscale…
+Tailscale installato. Ora collega questo PC.|Tailscale is installed. You can now connect this PC.
+Vuoi scollegare questo PC dalla VPN Tailscale?|Disconnect this PC from the Tailscale VPN?
+Collegamento alla VPN in corso…|Connecting to the VPN…
+Disconnessione dalla VPN in corso…|Disconnecting from the VPN…
+Completa il collegamento dall’app Tailscale vicino all’orologio o aggiorna lo stato.|Finish connecting in the Tailscale app in the system tray or refresh the status.
+Disconnessione non completata. Controlla l’app Tailscale o le regole della rete.|Could not disconnect. Check the Tailscale app or your network policies.
+Completa l’accesso nel browser. Questa finestra si aggiorna automaticamente.|Finish signing in through your browser. This window updates automatically.
+Installa Tailscale|Install Tailscale
+Disconnetti VPN|Disconnect VPN
+Accedi nel browser|Sign in in your browser
+VPN collegata|VPN connected
+VPN disconnessa|VPN disconnected
+Accedi a Tailscale per creare o usare la tua rete privata.|Sign in to Tailscale to create or use your private network.
+Il dispositivo attende l’approvazione dell’amministratore della rete.|This device is waiting for the network administrator’s approval.
+Tailscale si sta collegando…|Tailscale is connecting…
+Stato non disponibile. Controlla l’app Tailscale vicino all’orologio.|Status unavailable. Check Tailscale in the system tray.
+Sul secondo dispositivo installa Tailscale e usa lo stesso account o accetta un invito alla rete.|Install Tailscale on your second device and use the same account or accept an invitation to the network.
+Impossibile aprire il browser predefinito.|Could not open the default browser.
+Ottimizza rete|Optimize network
+Verifica le prestazioni di Ethernet e Wi-Fi.|Check Ethernet and Wi-Fi performance settings.
+Controlla Ethernet, Wi-Fi e la ricezione TCP. Ethernet resta la connessione preferita quando è disponibile.|Check Ethernet, Wi-Fi and TCP receive settings. Ethernet stays preferred when available.
+Ottimizza connessione|Optimize connection
+Controlla connessioni|Check connections
+Ripristina prestazioni di rete|Restore network performance settings
+Verifica delle connessioni in corso…|Checking connections…
+Ottimizzazione di rete non disponibile. |Network optimization is unavailable. 
+Rete: controllo della ricezione TCP|Network: checking TCP receive settings
+Rete: controllo Ethernet|Network: checking Ethernet
+Rete: profilo prestazioni Wi-Fi|Network: Wi-Fi performance profile
+Ricezione TCP: impostazione gestita da Windows o non disponibile.|TCP receive: controlled by Windows or unavailable.
+Prestazioni Wi-Fi: profilo gestito da un criterio di Windows.|Wi-Fi performance: controlled by Windows policy.
+Prestazioni Wi-Fi: regolazione non esposta dal profilo attivo.|Wi-Fi performance: the current power plan does not expose this setting.
+Un’ottimizzazione di rete è già in corso.|Network optimization is already running.
+Nessuna scheda Ethernet o Wi-Fi rilevata.|No Ethernet or Wi-Fi adapter was found.
+scollegata|disconnected
+prestazioni massime|maximum performance
+risparmio minimo|minimum power saving
+risparmio medio|medium power saving
+risparmio massimo|maximum power saving
+>Adattamento ricezione TCP: {0}.|TCP receive window autotuning: {0}.
+>{0} · {1}: {2}.|{0} · {1}: {2}.
+>{0}: distribuzione del carico RSS non disponibile.|{0}: RSS load distribution is unavailable.
+>{0}: RSS {1}.|{0}: RSS {1}.
+>Wi-Fi: {0} con alimentatore, {1} a batteria.|Wi-Fi: {0} on external power, {1} on battery.
+>Ricezione TCP non configurabile. {0}|Unable to configure TCP receive settings. {0}
+>RSS non configurabile per {0}. {1}|Unable to configure RSS for {0}. {1}
+>Prestazioni Wi-Fi non configurabili. {0}|Unable to configure Wi-Fi performance. {0}
+Quad9 filtra domini dannosi. La rotazione MAC si applica alla prossima connessione Wi-Fi compatibile.|Quad9 filters known malicious domains. MAC rotation applies on the next supported Wi-Fi connection.
+Applica DNS Quad9 (9.9.9.9)|Apply Quad9 DNS (9.9.9.9)
+Ruota ogni giorno il MAC Wi-Fi|Rotate the Wi-Fi MAC address daily
+Scheda di rete attiva|Active network adapter
+Applica privacy|Apply privacy settings
+Rileva schede|Detect adapters
+Ripristina impostazioni di rete|Restore network settings
+Nessuna scheda di rete compatibile attiva.|No supported network adapter is active.
+Seleziona la scheda e le impostazioni da applicare.|Choose the network adapter and the settings to apply.
+Operazione di rete in corso…|Applying network settings…
+Scheda di rete scollegata o non disponibile.|Network adapter disconnected or unavailable.
+Dominio Windows o tunnel attivo. Impostazioni di rete conservate.|Windows domain or active tunnel detected. Network settings preserved.
+DNS del profilo di rete già configurato. Modifica saltata.|Network profile already has DNS settings. Change skipped.
+DNS cambiati da un’altra applicazione. Modifica saltata.|Another application changed DNS. Change skipped.
+Windows non ha confermato i DNS richiesti.|Windows did not confirm the requested DNS settings.
+Nessun percorso Internet disponibile per i DNS.|No Internet route available for DNS.
+Rotazione MAC disponibile per una rete Wi-Fi compatibile.|MAC rotation requires a supported Wi-Fi network.
+Rotazione MAC giornaliera attiva per il profilo Wi-Fi.|Daily MAC rotation enabled for the Wi-Fi profile.
+Profilo Wi-Fi modificato altrove. Rotazione lasciata invariata.|The Wi-Fi profile was changed elsewhere. MAC rotation left as configured.
+Nessun ripristino di rete da eseguire.|There are no network settings to restore.
+Windows non ha confermato il ripristino dei DNS.|Windows did not confirm the DNS restore.
+Impostazioni DNS ripristinate.|DNS settings restored.
+Rotazione MAC ripristinata.|MAC rotation restored.
+Una configurazione di rete è già in corso.|Network settings are already being updated.
+Formato DNS non riconosciuto. Modifica saltata.|Unrecognized DNS format. Change skipped.
+Nessun profilo Wi-Fi connesso.|No connected Wi-Fi profile.
+Profilo Wi-Fi gestito da criteri Windows.|This Wi-Fi profile is managed by Windows policy.
+Nome della rete Wi-Fi non supportato.|Unsupported Wi-Fi network name.
+Windows non ha completato la modifica Wi-Fi.|Windows did not complete the Wi-Fi change.
+Questo profilo Wi-Fi non consente la rotazione richiesta.|This Wi-Fi profile does not support the requested rotation.
+Profilo Wi-Fi aziendale o non riconosciuto. Rotazione saltata.|Enterprise or unrecognized Wi-Fi profile. Rotation skipped.
+Disco USB online a inizio backup, offline alla fine|Bring USB disk online before backup and offline afterwards
+Lascia collegato un disco USB dedicato al backup.|Leave a dedicated USB backup disk connected.
+Collega il disco USB e rendilo online per la prima configurazione.|Connect the USB disk and bring it online for initial setup.
+La gestione online/offline richiede un disco USB di backup dedicato.|Automatic online/offline switching requires a dedicated USB backup disk.
+Windows non espone un identificativo stabile per questo disco USB.|Windows does not provide a stable ID for this USB disk.
+Disco USB di backup non configurato.|No USB backup disk configured.
+Preparazione del disco USB di backup…|Preparing the USB backup disk…
+Il volume USB configurato non è ricomparso dopo l’attivazione.|The configured USB volume did not reappear after the disk came online.
+Windows non ha completato l’avvio della copia.|Windows did not start the copy successfully.
+La copia ha superato il tempo massimo previsto.|The copy exceeded the maximum run time.
+Disco USB offline fino al prossimo backup.|The USB disk is offline until the next backup.
+Impossibile mettere offline il disco USB. |Could not take the USB disk offline. 
+Disco USB configurato non presente.|The configured USB disk is not connected.
+Windows non ha eseguito il cambio di stato del disco USB.|Windows could not change the USB disk state.
+Windows non ha confermato lo stato del disco USB.|Windows did not confirm the USB disk state.
+Windows ha messo offline il disco USB per un motivo diverso dalla richiesta dell’utente.|Windows took the USB disk offline for a reason other than user policy.
+Avvia il backup USB gestito dalla sua pianificazione.|Start this managed USB backup from its schedule.
+InfoAzi · Backup con permessi utente|InfoAzi · Backup with user permissions
+Shadow Copy è automatica per le origini locali NTFS compatibili.|Shadow Copy is automatic for supported local NTFS sources.
+Preparazione delle istantanee Shadow Copy…|Preparing Shadow Copy snapshots…
+Origini lette con Shadow Copy: {0}.|Sources read using Shadow Copy: {0}.
+Shadow Copy non applicabile alle origini di questo backup.|Shadow Copy does not apply to these backup sources.
+Shadow Copy non disponibile. Copia diretta: |Shadow Copy unavailable. Using a direct copy: 
+Windows non ha completato l’istantanea VSS.|Windows did not complete the VSS snapshot.
+Percorso dell’istantanea VSS non valido.|Invalid VSS snapshot path.
+L’origine è un collegamento o un file non disponibile localmente.|The source is a link or is unavailable locally.
+Copia in corso…|Copy in progress…
+Spunta più app per disinstallarle in sequenza. Le app con un ultimo avvio rilevato da almeno 90 giorni sono proposte a parte.|Check multiple apps to uninstall them in order. Apps last seen launching at least 90 days ago are listed separately.
+Spunta le suggerite visibili|Check visible suggestions
+Azzera selezione|Clear selection
+Disinstalla app selezionate|Uninstall selected apps
+Ferma dopo questa app|Stop after this app
+Rimozione|Removal
+Ultimo avvio rilevato|Last recorded launch
+Possibili app dormienti|Possibly unused apps
+Resoconto disinstallazione|Uninstall report
+La coda è attiva. Puoi fermarla alla fine dell’app corrente.|The queue is running. You can stop it after the current app.
+{0} app rilevate · {1} con avvio rilevato almeno 90 giorni fa.|{0} apps found · {1} last seen launching at least 90 days ago.
+L’ultimo avvio registrato da Esplora file risale ad almeno 90 giorni fa. La cronologia può essere incompleta.|File Explorer last recorded a launch at least 90 days ago. This history can be incomplete.
+App pacchettizzata dell’utente corrente|Packaged app for the current user
+Da impostazioni Windows|In Windows Settings
+Automatica|Automatic
+Con finestra del produttore|Vendor dialog
+Avvio della coda di disinstallazione…|Starting the uninstall queue…
+{0} di {1} · {2}|{0} of {1} · {2}
+Rimozione verificata.|Removal verified.
+Pulizia residui interrotta. |Leftover cleanup stopped. 
+App già assente.|App already absent.
+Serve un riavvio per completare la rimozione.|Restart Windows to complete removal.
+Windows mostra ancora l’app come installata.|Windows still lists the app as installed.
+Rimosse: {0} · Già assenti: {1} · Da riavviare: {2} · Da verificare: {3} · Non avviate: {4}.|Removed: {0} · Already absent: {1} · Restart needed: {2} · To check: {3} · Not started: {4}.
+Conferma la disinstallazione|Confirm uninstall
+Controlla le app selezionate. Service Desk le rimuove una alla volta. Windows o il produttore possono chiedere una conferma.|Review the selected apps. Service Desk removes them one at a time. Windows or the vendor may ask for confirmation.
+Pulisci anche cache, log e temporanei residui delle app rimosse|Also clean leftover caches, logs and temporary files
+Avvia disinstallazione|Start uninstalling
+Ricerca dei residui delle app rimosse…|Looking for removed app leftovers…
+Cartelle residue trovate: {0}. Spunta le voci da pulire.|Leftover folders found: {0}. Check those you want to clean.
+Controlla il resoconto della pulizia.|Review the cleanup report.
+Disinstalla selezionate ({0})|Uninstall selected ({0})
+La cronologia di avvio non è disponibile.|Launch history is unavailable.
+La voce è cambiata. Aggiorna l’elenco e conferma di nuovo.|The app record changed. Refresh the list and confirm again.
+Completa eventuali passaggi nella finestra del produttore.|Complete any steps in the vendor dialog.
+Windows sta eseguendo la disinstallazione automatica.|Windows is uninstalling the app automatically.
+In attesa del programma di disinstallazione…|Waiting for the uninstaller…
+Disinstallazione annullata.|Uninstall canceled.
+Windows non ha potuto avviare il disinstallatore.|Windows could not launch the uninstaller.
+Il disinstallatore ha restituito il codice {0}.|The uninstaller returned code {0}.
+Identificativo dell’app pacchettizzata non valido.|Invalid packaged app identifier.
+Windows non ha risposto alla richiesta sulle app pacchettizzate.|Windows did not respond to the packaged app query.
+Windows non ha restituito l’elenco delle app pacchettizzate.|Windows did not return the packaged app list.
+Installa la suite per avviare la disinstallazione.|Install the suite before running the uninstaller.
+Il comando di disinstallazione è troppo lungo.|The uninstall command is too long.
+Windows non ha avviato il disinstallatore nella sessione corrente.|Windows did not start the uninstaller in the current session.
+Rimuovi più app e verifica quelle poco usate.|Remove multiple apps and review possibly unused ones.
+Cache app di sviluppo|Developer app cache
+Versione precedente di |Older version of 
+App in uso o versione cambiata. Elementi conservati.|App in use or version changed. Items kept.
+Pulisci Codex e altre app|Clean Codex and other apps
+Preparazione della pulizia di Codex e altre app…|Preparing to clean Codex and other apps…
+Controlla cache e vecchie versioni idonee di Codex, Claude, Cursor e Windsurf.|Check eligible caches and older versions of Codex, Claude, Cursor and Windsurf.
+Controllo delle cache e delle versioni precedenti…|Checking caches and older versions…
+Nessuna cache o versione precedente idonea alla pulizia.|No eligible caches or older versions found.
+App aperte o in background, saltate: {0}.|Open or background apps skipped: {0}.
+Codex è aperto. Chiudilo per pulire le cache del browser integrato.|Codex is open. Close it to clean its built-in browser caches.
+Stima delle cache del browser di Codex…|Estimating Codex browser caches…
+Avanzamento dell’operazione|Operation progress
+Operazioni all’avvio · |Startup operations · 
+Lettura del piano di backup…|Reading the backup plan…
+Svuotamento del Cestino…|Emptying the Recycle Bin…
+Pulizia dei temporanei in corso…|Cleaning temporary files…
+ · Fase corrente {0}%| · Current phase {0}%
+Richiesta di chiusura dell’app…|Asking the app to close…
+Ricerca aggiornamenti di Service Desk…|Checking for Service Desk updates…
+Cache del browser rilevate (stima): {0}.|Browser caches found (estimated): {0}.
+Codex · cache del browser|Codex · browser cache
+Codex · log diagnostici (oltre 30 giorni)|Codex · diagnostic logs (older than 30 days)
+Codex · rapporti di arresto (oltre 30 giorni)|Codex · crash reports (older than 30 days)
+Codex · cache degli strumenti (oltre 14 giorni)|Codex · tool caches (older than 14 days)
+{0} file rimossi in totale · {1} liberati.|{0} files removed in total · {1} freed.
+App riaperta durante la pulizia. Operazione interrotta per questa cartella.|The app reopened during cleanup. Cleanup stopped for this folder.
+Vedi resoconto di avvio|View startup report
+Resoconto di avvio|Startup report
+Risultato delle operazioni automatiche eseguite all’apertura.|Results of the automatic operations run at launch.
+Operazione interrotta o non riuscita.|Operation interrupted or unsuccessful.
+Scarica Service Smartphone per Android|Download Service Smartphone for Android
+Inquadra il codice con la fotocamera del telefono per scaricare la beta Android.|Scan the code with your phone camera to download the Android beta.
+Codice QR per scaricare Service Smartphone|QR code to download Service Smartphone
+Apri la pagina di download|Open the download page
+Cerca strumento|Find a tool
+Esplora funzioni|Explore features
+Apri l’assistente per scegliere cosa fare.|Open the assistant to choose what to do.
+Scrivi cosa vuoi fare oppure scegli una funzione. L’assistente ti mostra da dove partire.|Describe what you want to do or choose a feature. The assistant shows you where to start.
+Come posso aiutarti?|How can I help?
+Tutte le funzioni|All tools
+Funzione selezionata|Selected tool
+Libera spazio|Free up space
+voglio liberare spazio sul disco|free up disk space
+voglio fare un backup|back up my files
+crea una VPN con Tailscale|create a VPN with Tailscale
+Funzioni suggerite|Suggested features
+Non ho trovato una funzione adatta.|I couldn’t find a matching feature.
+Prova con un’altra richiesta, come «controlla i driver» o «recupera un file dal backup».|Try another request, such as “check drivers” or “recover a file from backup.”
+Consulta l’esito degli aggiornamenti automatici.|Review the results of automatic updates.
+Assistente InfoAzi|InfoAzi Assistant
+Aiuto per scegliere lo strumento adatto.|Find the right tool for what you want to do.
+Scegli cosa vuoi fare. Ti indico da quale strumento partire.|Choose what you want to do and I’ll suggest where to start.
+Strumento consigliato|Recommended tool
+Apri lo strumento|Open the tool
+Liberare spazio|Free up disk space
+Vedi quanto spazio occupano i file temporanei e le cache. Scegli quali categorie pulire prima di eliminare qualcosa.|See how much space temporary files and caches take up. Choose which categories to clean before deleting anything.
+Aggiornare il computer|Update the computer
+Manutenzione di Windows e driver|Windows and driver maintenance
+Cerca aggiornamenti dei driver compatibili e controlla i componenti di Windows. Puoi scegliere quale operazione eseguire.|Check for supported driver updates and inspect Windows components. You can choose which task to run.
+Salvare una copia dei file|Make a copy of my files
+Scegli cosa copiare, dove salvare il backup e quando ripetere la copia. Puoi usare un disco esterno o una cartella di rete.|Choose what to copy, where to save it and when to run it again. You can use an external drive or a network folder.
+Recuperare file dal backup|Recover files from a backup
+Apri Backup e scegli Cronologia e ripristino. Seleziona una data, poi il file o la cartella da recuperare.|Open Backup and select History and restore. Choose a date, then the file or folder to recover.
+Capire perché il computer è lento|Find out why the computer is slow
+Memoria e avvio di Windows|Memory and Windows startup
+Controlla quali programmi usano più memoria e quali si avviano con Windows. Parti da questa verifica prima di modificare qualcosa.|See which programs use the most memory and which start with Windows. Start here before changing anything.
+Far durare di più la batteria|Make the battery last longer
+Confronta i profili e scegli quello adatto a come usi il portatile. Il profilo Adattivo regola i consumi mentre lavori.|Compare power profiles and choose one that fits how you use your laptop. Adaptive adjusts power use while you work.
+Rimuovi i file temporanei lasciati da Windows e dai programmi.|Remove temporary files left by Windows and installed programs.
+Pulizia dei browser|Browser cleanup
+Scegli quali dati temporanei rimuovere dai browser chiusi.|Choose which temporary data to remove from closed browsers.
+Scopri quali programmi usano la memoria (RAM) e quali partono con Windows.|See which programs use memory (RAM) and which start with Windows.
+Archivio del backup|Backup archive
+Percorso nel backup|Path in backup
+Forza chiusura e pulisci|Force close and clean
+I browser elencati possono essere chiusi anche se sono in background. Le cache ancora in uso saranno saltate.|The listed browsers can be closed even when running in the background. Caches that are still in use will be skipped.
+Salva il lavoro prima di proseguire. La chiusura forzata può perdere le modifiche non salvate. Puoi deselezionare le app da lasciare aperte.|Save your work before continuing. Force closing may discard unsaved changes. Clear the checkboxes for apps you want to leave open.
+Salva il lavoro prima di proseguire. La chiusura forzata dei browser può perdere le modifiche non salvate. |Save your work before continuing. Force closing browsers may discard unsaved changes. 
+Chiusura delle app e dei browser|Closing apps and browsers
+Cache saltate, browser ancora in esecuzione: {0}.|Caches skipped because these browsers are still running: {0}.
+Nessuna app da chiudere.|No apps to close.
+Controllo dei browser aperti…|Checking for running browsers…
+Pulisci cache disponibili|Clean available caches
+Cerca per nome, attività o categoria. Ctrl+F|Search by name, task or category. Ctrl+F
+Azzera ricerca|Clear search
+Risultati della ricerca|Search results
+Strumento|Tool
+Funzione|What it does
+Apri strumento|Open tool
+Nessuno strumento trovato.|No tools found.
+Strumenti trovati: {0}|Tools found: {0}
+Disco Windows ({0}) · {1} disponibili|Windows drive ({0}) · {1} free
+Apri Service Desk|Open Service Desk
+Chiudi icona di Service Desk|Close Service Desk tray icon
+Configurazione guidata|Guided setup
+Proteggi i file importanti e scegli cosa migliorare sul PC.|Protect important files and choose what to improve on this PC.
+Backup dei tuoi file|Back up your files
+Parti da Desktop e Documenti. Aggiungi le cartelle che vuoi proteggere e scegli un disco esterno o una cartella di rete.|Start with Desktop and Documents. Add folders you want to protect and choose an external drive or a network folder.
+Configura il backup|Set up backup
+Scegli cosa copiare, dove salvare il backup e quando eseguirlo.|Choose what to copy, where to store the backup and when to run it.
+Spazio e autonomia|Storage and battery life
+Controlla lo spazio recuperabile prima di eliminare file. Scegli un profilo energetico adatto a come usi il PC.|Check how much space you can recover before deleting files. Choose a power profile that suits how you use this PC.
+Analizza lo spazio|Review storage
+Esamina temporanei e cache. Decidi tu cosa rimuovere.|Review temporary files and caches. Choose what to remove.
+Apri i profili energetici|Open power profiles
+Trova un equilibrio tra autonomia e prestazioni.|Find a balance between battery life and performance.
+Salta configurazione|Skip setup
+Avanti|Next
+Passaggio 1 di 2|Step 1 of 2
+Passaggio 2 di 2|Step 2 of 2
+Adattivo · Ethernet e Wi-Fi|Adaptive · Ethernet and Wi-Fi
+Regola il processore in base a corrente, batteria e carico. Service Desk gestisce la priorità Ethernet con ogni profilo.|Adjusts the processor based on power source, battery charge, and workload. Service Desk manages Ethernet preference with every profile.
+Controllo origine {0} di {1}…|Checking source {0} of {1}…
+Registrazione del punto di ripristino…|Saving the recovery point…
+Verifica o copia di {0}…|Checking or copying {0}…
+Verifica della destinazione…|Checking the backup destination…
+Scegli cosa salvare e dove. Avvia il backup ora oppure imposta quando ripeterlo.|Choose what to back up and where to save it. Run the backup now or schedule it.
+L’archivio non risponde. Controlla il disco o la rete, poi premi Aggiorna.|The archive is not responding. Check the drive or network, then select Refresh.
+Situazione attuale|Current status
+Lettura di alimentazione e rete…|Reading power and network status…
+Alimentazione e rete non disponibili al momento.|Power and network status are temporarily unavailable.
+Consumo della batteria|Battery discharge
+Carico del processore|CPU load
+Traffico di rete|Network traffic
+Backup e ripristino|Backup and restore
+Prestazioni del PC|PC performance
+A batteria · scegli un profilo per l’autonomia|On battery · choose a profile for battery life
+Batteria al {0}% · scegli un profilo per l’autonomia|Battery at {0}% · choose a profile for battery life
+Ethernet e alimentatore · più prestazioni con il profilo Adattivo|Ethernet and external power · Adaptive favors performance
+Alimentatore · prestazioni regolate in base al carico nel profilo Adattivo|Plugged in · Adaptive adjusts performance to workload
+Misura in watt non disponibile su questo PC|Power draw in watts is unavailable on this PC
+Alimentazione esterna|External power
+scollegato|disconnected
+Traffico totale osservato: {0:0.00} Mbit/s|Total observed traffic: {0:0.00} Mbit/s
+Indietro|Back
+Fine|Finish
+
+Cronologia e ripristino|Backup history and restore
+Cronologia backup|Backup history
+Scegli una data, trova un file o una cartella e ripristina la copia desiderata.|Choose a date, find a file or folder, and restore the copy you want.
+Punti di ripristino|Restore points
+Torna su|Up one level
+Origini del backup|Backup sources
+Cerca in questa data|Search this backup
+File e cartelle del punto di ripristino|Files and folders in the restore point
+Ripristina in…|Restore to…
+Ripristina in origine|Restore to original folder
+Scegli archivio|Choose archive
+Apri backup precedente|Open previous backup
+Interrompi ripristino|Stop restore
+Cerco i punti di ripristino…|Finding restore points…
+Collega il disco di backup o scegli l’archivio.|Connect your backup drive or choose the archive.
+Archivio assente. Scegli il disco di backup o la cartella dell’account.|Archive not found. Choose the backup drive or the account folder.
+Il primo punto di ripristino verrà creato dal prossimo backup.|Your next backup will create the first restore point.
+Punti disponibili: {0} · non leggibili: {1}|Available points: {0} · unreadable: {1}
+Apro il punto di ripristino…|Opening the restore point…
+Punto di ripristino pronto.|Restore point ready.
+Punto parziale. Elementi saltati durante il backup: {0}.|Partial point. Items skipped during backup: {0}.
+Ripristinare «{0}» in questa cartella?|Restore “{0}” to this folder?
+I file già presenti vengono conservati.|Existing files will be kept.
+Verifica e ripristino in corso…|Verifying and restoring…
+Ripristinati: {0} file · saltati: {1}|Restored: {0} files · skipped: {1}
+Ripristino interrotto. I file già recuperati sono disponibili.|Restore stopped. Files already recovered are available.
+Nessun punto di ripristino registrato.|No restore point was recorded.
+Punto di ripristino del {0:g}|Restore point from {0:g}
+Parziale|Partial
+Il file è cambiato durante la copia.|The file changed while it was being copied.
+Scegli una cartella fuori dall’archivio dei backup.|Choose a folder outside the backup archive.
+Troppi file con lo stesso nome nella destinazione.|Too many items with the same name in the destination.
+ripristinato|restored
+Percorso o archivio di backup non valido.|Invalid backup path or archive.
+La verifica di integrità del file è fallita.|The file failed its integrity check.
+
+Archivio: |Archive: 
+Mostro i primi 5.000 elementi. Usa la ricerca per restringere i risultati.|Showing the first 5,000 items. Use search to narrow the results.
+Contenuti salvati: {0} · riutilizzati: {1} · elementi saltati: {2}|Contents saved: {0} · reused: {1} · items skipped: {2}
+
+La connessione è caduta prima del completamento del download.|The connection dropped before the download finished.
+La protezione di Windows ha bloccato l’installer. La suite si apre con la versione installata.|Windows protection blocked the installer. The currently installed version will open.
+Server di backup SMB non raggiungibile. Controlla la rete del server o del NAS.|The SMB backup server is unreachable. Check the server or NAS network connection.
+
+La verifica della firma SMB del server di backup è fallita.|The backup server's SMB signature check failed.
+
+Wi-Fi al massimo · Risparmio|Maximum Wi-Fi · Power saving
+Riduce i consumi di CPU e grafica. Mantiene il Wi-Fi alle massime prestazioni anche a batteria, se supportato da Windows.|Reduces CPU and graphics power use. Keeps Wi-Fi at maximum performance even on battery, where Windows supports it.
+Il Wi-Fi mantiene le prestazioni massime dove supportato.|Wi-Fi keeps maximum performance where supported.
+Profili per autonomia, prestazioni e Wi-Fi.|Profiles for battery life, performance and Wi-Fi.
+Wi-Fi (prestazioni massime)|Wi-Fi (maximum performance)
+Aggiorna ora|Update now
+Avvia subito gli aggiornamenti di app, Windows e driver compatibili.|Start updating apps, Windows, and compatible drivers immediately.
+Collegati a Internet per avviare gli aggiornamenti.|Connect to the internet to start updates.
+Segui le fasi e gli esiti degli aggiornamenti. WinGet e la manutenzione di Windows possono richiedere alcuni minuti.|Follow update progress and results. WinGet and Windows maintenance may take a few minutes.
+Suggerisci con Ollama|Suggest with Ollama
+Usa il modello Ollama installato sul computer per suggerire una funzione.|Use the Ollama model installed on this computer to suggest a tool.
+Ollama sta cercando una funzione adatta…|Ollama is looking for a suitable tool…
+Funzione suggerita da Ollama|Tool suggested by Ollama
+Ollama non ha trovato una funzione adatta. Puoi usare la ricerca qui sopra.|Ollama found no suitable tool. You can use the search box above.
+Ollama non risponde. Avvialo e verifica che il modello qwen2.5:1.5b sia installato.|Ollama is not responding. Start it and check that the qwen2.5:1.5b model is installed.
