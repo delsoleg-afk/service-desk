@@ -1,0 +1,13 @@
+/artifacts/
+*.exe
+*.dll
+*.msi
+*.wixobj
+*.wixpdb
+*.pfx
+*.p12
+*.pem
+*.key
+*.dpapi
+*.log
+.env*
